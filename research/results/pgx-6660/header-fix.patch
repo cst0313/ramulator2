@@ -1,0 +1,11 @@
+--- a/build.py
++++ b/build.py
+@@ -28,6 +28,8 @@
+ args = [os.environ.get('CMAKE', 'cmake'), '-G', 'Unix Makefiles', '-S', str(native),
+         '-B', str(build), '-DCMAKE_BUILD_TYPE=Release',
+         '-DPython_EXECUTABLE=' + sys.executable, '-DFETCHCONTENT_FULLY_DISCONNECTED=ON']
++if os.environ.get('RAMULATOR_PYTHON_INCLUDE_DIR'):
++    args.append('-DPython_INCLUDE_DIR=' + os.environ['RAMULATOR_PYTHON_INCLUDE_DIR'])
+ for dependency in ['yaml-cpp', 'fmt', 'nanobind']:
+     args += ['-DFETCHCONTENT_SOURCE_DIR_' + dependency.upper() + '=' + str(p / 'vendor' / dependency)]
+ run(args, 'configure')

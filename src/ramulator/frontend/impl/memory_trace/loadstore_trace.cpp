@@ -1,4 +1,6 @@
 #include <filesystem>
+#include <cstdlib>
+#include <cstdint>
 #include <fmt/format.h>
 #include <fstream>
 #include <iostream>
@@ -20,6 +22,18 @@ class LoadStoreTrace : public IFrontEnd, public Implementation {
   };
   std::vector<Trace> m_trace;
 
+  bool research_drain = std::getenv("RAMULATOR_R1_DRAIN") != nullptr;
+  size_t outstanding = 0;
+  uint64_t tick_id=0,observed=0,obs_hash=1469598103934665603ULL;
+  const char* observation_path=std::getenv("RAMULATOR_R1_CALLBACK");
+  void observe(int kind,const Request& r) {
+    if(!observation_path) return; ++observed;
+    for(auto v:{uint64_t(kind),tick_id,uint64_t(r.addr),uint64_t(r.type_id),uint64_t(r.arrive),uint64_t(r.depart)}) {obs_hash^=v;obs_hash*=1099511628211ULL;}
+  }
+ public:
+  ~LoadStoreTrace() {if(observation_path){std::ofstream f(observation_path);f<<observed<<" "<<obs_hash<<"\n";}}
+ private:
+
   size_t m_trace_length = 0;
   size_t m_curr_trace_idx = 0;
 
@@ -37,11 +51,16 @@ class LoadStoreTrace : public IFrontEnd, public Implementation {
   };
 
   void tick() override {
+    ++tick_id;
+    if(research_drain && m_trace_count>=m_trace_length) return;
     const Trace& t = m_trace[m_curr_trace_idx];
     Request req(t.addr, t.is_write ? Request::Type::Write : Request::Type::Read);
     req.size_bytes = m_memory_system->get_tx_bytes();
+    if(research_drain) { ++outstanding; req.callback=[this](Request& done) { observe(1,done); --outstanding; }; }
     bool request_sent = m_memory_system->send(req);
+    if(research_drain && !request_sent) --outstanding;
     if (request_sent) {
+      observe(0,req);
       m_curr_trace_idx = (m_curr_trace_idx + 1) % m_trace_length;
       m_trace_count++;
     }
@@ -107,7 +126,7 @@ class LoadStoreTrace : public IFrontEnd, public Implementation {
   };
 
   bool is_finished() override {
-    return m_trace_count >= m_trace_length;
+    return m_trace_count >= m_trace_length && (!research_drain || outstanding==0);
   };
 };
 
