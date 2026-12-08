@@ -1,0 +1,29 @@
+{
+  "source": "https://github.com/CMU-SAFARI/MemBen",
+  "commit": "fad76358eae92154e618e8ec05f481a3834b0c71",
+  "file": "multimedia/h264-decode.tar.gz",
+  "license": "MIT",
+  "conversion": "First 32768 memory operations. Each CPU trace line contributes read address then optional write address. Non-memory instruction gaps omitted for saturated memory replay; this is not CPU IPC simulation. Original addresses retained; native RoBaRaCoCh mapping used.",
+  "files": {
+    "h264-decode.tar.gz": {
+      "bytes": 2082926,
+      "sha256": "05a5b2c3973465ebaaa264dc6620b54761ab7b3542371b728445239960f270fe"
+    },
+    "h264-decode.trace": {
+      "bytes": 7580319,
+      "sha256": "02c72232d3d32c8d6ce3ed2f59a903828dea436c513f1a98431cf8eca11fe0e6"
+    },
+    "mixed.trace": {
+      "bytes": 351767,
+      "sha256": "e7b4221ec2e97e6b197bff0cbf5231f665af82c6fe7aea91b56fcea045d7ac6f"
+    },
+    "read.trace": {
+      "bytes": 351700,
+      "sha256": "28fa29c652a1f4fb8898601372f9dd4f1326fe1eb01f2c8db0d6e7f3867b9839"
+    },
+    "h264.trace": {
+      "bytes": 414663,
+      "sha256": "e35a05e1c5a729e838e9574ab657731dae98c07615690e3146647c463ca410ce"
+    }
+  }
+}

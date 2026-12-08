@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Europe/Zurich",
+  "host_architecture": "x86_64",
+  "native_semantic_invocations": 72,
+  "full_nonreference_comparisons": 60,
+  "targeted_comparisons": 162,
+  "timed_performance_invocations": 0,
+  "standards": {
+    "DDR5": {
+      "semantic_invocations": 24,
+      "coverage": [
+        {
+          "traffic": "read",
+          "q": 128,
+          "preq": 33602229,
+          "forward": 33602229,
+          "skipped": 2357292
+        },
+        {
+          "traffic": "mixed",
+          "q": 512,
+          "preq": 98716439,
+          "forward": 98716439,
+          "skipped": 11857136
+        },
+        {
+          "traffic": "mixed",
+          "q": 32,
+          "preq": 10123578,
+          "forward": 10123578,
+          "skipped": 867388
+        },
+        {
+          "traffic": "h264",
+          "q": 128,
+          "preq": 33400529,
+          "forward": 33400529,
+          "skipped": 2906700
+        }
+      ]
+    },
+    "HBM3": {
+      "semantic_invocations": 24,
+      "coverage": [
+        {
+          "traffic": "read",
+          "q": 128,
+          "preq": 37514931,
+          "forward": 37514931,
+          "skipped": 4104337
+        },
+        {
+          "traffic": "mixed",
+          "q": 512,
+          "preq": 100388745,
+          "forward": 100388745,
+          "skipped": 12750523
+        },
+        {
+          "traffic": "mixed",
+          "q": 32,
+          "preq": 8776021,
+          "forward": 8776021,
+          "skipped": 809103
+        },
+        {
+          "traffic": "h264",
+          "q": 128,
+          "preq": 16306819,
+          "forward": 16306819,
+          "skipped": 2080463
+        }
+      ]
+    },
+    "HBM4": {
+      "semantic_invocations": 24,
+      "coverage": [
+        {
+          "traffic": "read",
+          "q": 128,
+          "preq": 48848871,
+          "forward": 48848871,
+          "skipped": 4183164
+        },
+        {
+          "traffic": "mixed",
+          "q": 512,
+          "preq": 131324659,
+          "forward": 131324659,
+          "skipped": 13310215
+        },
+        {
+          "traffic": "mixed",
+          "q": 32,
+          "preq": 11251394,
+          "forward": 11251394,
+          "skipped": 795875
+        },
+        {
+          "traffic": "h264",
+          "q": 128,
+          "preq": 19583789,
+          "forward": 19583789,
+          "skipped": 1990598
+        }
+      ]
+    }
+  },
+  "timer_checks": [
+    {
+      "case": "successful blocking wait",
+      "seconds": 0.037697018997278064
+    },
+    {
+      "case": "successful blocking wait",
+      "seconds": 0.016726193993235938
+    },
+    {
+      "case": "successful blocking wait",
+      "seconds": 0.016855516005307436
+    },
+    {
+      "case": "watchdog kills/reaps stalled child",
+      "passed": true
+    },
+    {
+      "case": "nonzero exit preserved",
+      "passed": true
+    }
+  ]
+}
