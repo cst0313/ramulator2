@@ -1,0 +1,16 @@
+;; Function Ramulator::DRAMDevice::check_timing (_ZN9Ramulator10DRAMDevice12check_timingEiRKSt6vectorIiSaIiEEl, funcdef_no=5472, decl_uid=145980, cgraph_uid=1271, symbol_order=1721)
+
+bool Ramulator::DRAMDevice::check_timing (struct DRAMDevice * const this, int command, const struct AddrVec_t & addr_vec, Clk_t clk)
+{
+  struct DRAMNode * _3;
+  bool _8;
+
+  <bb 2> [local count: 1073741824]:
+  _3 = MEM[(struct DRAMNode * const &)this_1(D) + 16];
+  _8 = Ramulator::DRAMNode::check_timing (_3, command_4(D), addr_vec_5(D), clk_6(D)); [tail call]
+  return _8;
+
+}
+
+
+

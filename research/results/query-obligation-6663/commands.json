@@ -1,0 +1,303 @@
+[
+  {
+    "argv": [
+      "g++",
+      "--version"
+    ],
+    "environment_delta": {}
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "${WORKSPACE}",
+      "rev-parse",
+      "HEAD"
+    ],
+    "environment_delta": {}
+  },
+  {
+    "argv": [
+      "g++",
+      "-std=c++20",
+      "-O2",
+      "-fPIC",
+      "-fsemantic-interposition",
+      "-I${WORKSPACE}/src",
+      "-I${VENDOR}/fmt/include",
+      "-fdump-tree-optimized",
+      "-fdump-ipa-pure-const",
+      "-fdump-ipa-cgraph",
+      "-c",
+      "${WORKSPACE}/src/ramulator/dram/node.cpp",
+      "-o",
+      "node.o"
+    ],
+    "environment_delta": {}
+  },
+  {
+    "argv": [
+      "g++",
+      "-std=c++20",
+      "-O2",
+      "-fPIC",
+      "-fsemantic-interposition",
+      "-I${WORKSPACE}/src",
+      "-I${VENDOR}/fmt/include",
+      "-fdump-tree-optimized",
+      "-fdump-ipa-pure-const",
+      "-fdump-ipa-cgraph",
+      "-c",
+      "${WORKSPACE}/src/ramulator/dram/device.cpp",
+      "-o",
+      "device.o"
+    ],
+    "environment_delta": {}
+  },
+  {
+    "argv": [
+      "g++",
+      "-std=c++20",
+      "-O2",
+      "-fPIC",
+      "-fsemantic-interposition",
+      "-I${WORKSPACE}/src",
+      "-I${VENDOR}/fmt/include",
+      "-fdump-tree-optimized",
+      "-fdump-ipa-pure-const",
+      "-fdump-ipa-cgraph",
+      "-c",
+      "${WORKSPACE}/src/ramulator/controller/controller_base.cpp",
+      "-o",
+      "controller_base.o"
+    ],
+    "environment_delta": {}
+  },
+  {
+    "argv": [
+      "g++",
+      "-std=c++20",
+      "-O2",
+      "-fPIC",
+      "-fsemantic-interposition",
+      "-I${WORKSPACE}/src",
+      "-I${VENDOR}/fmt/include",
+      "-fdump-tree-optimized",
+      "-fdump-ipa-pure-const",
+      "-fdump-ipa-cgraph",
+      "-c",
+      "${WORKSPACE}/src/ramulator/controller/scheduler/impl/frfcfs.cpp",
+      "-o",
+      "frfcfs.o"
+    ],
+    "environment_delta": {}
+  },
+  {
+    "argv": [
+      "g++",
+      "-std=c++20",
+      "-O2",
+      "-fPIC",
+      "-fsemantic-interposition",
+      "-I${WORKSPACE}/src",
+      "-I${VENDOR}/fmt/include",
+      "-fdump-tree-optimized",
+      "-fdump-ipa-pure-const",
+      "-fdump-ipa-cgraph",
+      "-c",
+      "${WORKSPACE}/src/ramulator/controller/scheduler/impl/frfcfs_rowhit.cpp",
+      "-o",
+      "frfcfs_rowhit.o"
+    ],
+    "environment_delta": {}
+  },
+  {
+    "argv": [
+      "nm",
+      "-g",
+      "--defined-only",
+      "node.o"
+    ],
+    "environment_delta": {}
+  },
+  {
+    "argv": [
+      "g++",
+      "-std=c++20",
+      "-O2",
+      "-fPIC",
+      "-fsemantic-interposition",
+      "-I${WORKSPACE}/src",
+      "-I${VENDOR}/fmt/include",
+      "-shared",
+      "-Wl,--no-undefined",
+      "node.o",
+      "device.o",
+      "${WORKSPACE}/evidence-6663/bridge.cpp",
+      "-o",
+      "libquery.so"
+    ],
+    "environment_delta": {}
+  },
+  {
+    "argv": [
+      "g++",
+      "-std=c++20",
+      "-O2",
+      "-fPIC",
+      "-fsemantic-interposition",
+      "-I${WORKSPACE}/src",
+      "-I${VENDOR}/fmt/include",
+      "-shared",
+      "${WORKSPACE}/research/experiments/query_obligation/interpose.cpp",
+      "-ldl",
+      "-o",
+      "libinterpose.so"
+    ],
+    "environment_delta": {}
+  },
+  {
+    "argv": [
+      "g++",
+      "-std=c++20",
+      "-O2",
+      "-fPIC",
+      "-fsemantic-interposition",
+      "-I${WORKSPACE}/src",
+      "-I${VENDOR}/fmt/include",
+      "${WORKSPACE}/research/experiments/query_obligation/probe.cpp",
+      "-L.",
+      "-lquery",
+      "-ldl",
+      "-rdynamic",
+      "-Wl,-rpath,$ORIGIN",
+      "-o",
+      "probe"
+    ],
+    "environment_delta": {}
+  },
+  {
+    "argv": [
+      "readelf",
+      "-Ws",
+      "libquery.so"
+    ],
+    "environment_delta": {}
+  },
+  {
+    "argv": [
+      "objdump",
+      "-drC",
+      "libquery.so"
+    ],
+    "environment_delta": {}
+  },
+  {
+    "argv": [
+      "${WORKSPACE}/evidence-6663/probe"
+    ],
+    "environment_delta": {}
+  },
+  {
+    "argv": [
+      "${WORKSPACE}/evidence-6663/probe",
+      "unsafe-omit"
+    ],
+    "environment_delta": {}
+  },
+  {
+    "argv": [
+      "${WORKSPACE}/evidence-6663/probe"
+    ],
+    "environment_delta": {
+      "LD_PRELOAD": "${WORKSPACE}/evidence-6663/libinterpose.so",
+      "QUERY_EFFECT": "counter"
+    }
+  },
+  {
+    "argv": [
+      "${WORKSPACE}/evidence-6663/probe",
+      "unsafe-omit"
+    ],
+    "environment_delta": {
+      "LD_PRELOAD": "${WORKSPACE}/evidence-6663/libinterpose.so",
+      "QUERY_EFFECT": "counter"
+    }
+  },
+  {
+    "argv": [
+      "${WORKSPACE}/evidence-6663/probe"
+    ],
+    "environment_delta": {
+      "LD_PRELOAD": "${WORKSPACE}/evidence-6663/libinterpose.so",
+      "QUERY_EFFECT": "exception"
+    }
+  },
+  {
+    "argv": [
+      "${WORKSPACE}/evidence-6663/probe",
+      "unsafe-omit"
+    ],
+    "environment_delta": {
+      "LD_PRELOAD": "${WORKSPACE}/evidence-6663/libinterpose.so",
+      "QUERY_EFFECT": "exception"
+    }
+  },
+  {
+    "argv": [
+      "${WORKSPACE}/evidence-6663/probe"
+    ],
+    "environment_delta": {
+      "LD_PRELOAD": "${WORKSPACE}/evidence-6663/libinterpose.so",
+      "QUERY_EFFECT": "arrival"
+    }
+  },
+  {
+    "argv": [
+      "${WORKSPACE}/evidence-6663/probe",
+      "unsafe-omit"
+    ],
+    "environment_delta": {
+      "LD_PRELOAD": "${WORKSPACE}/evidence-6663/libinterpose.so",
+      "QUERY_EFFECT": "arrival"
+    }
+  },
+  {
+    "argv": [
+      "${WORKSPACE}/evidence-6663/probe"
+    ],
+    "environment_delta": {
+      "LD_PRELOAD": "${WORKSPACE}/evidence-6663/libinterpose.so",
+      "QUERY_EFFECT": "opaque"
+    }
+  },
+  {
+    "argv": [
+      "${WORKSPACE}/evidence-6663/probe",
+      "unsafe-omit"
+    ],
+    "environment_delta": {
+      "LD_PRELOAD": "${WORKSPACE}/evidence-6663/libinterpose.so",
+      "QUERY_EFFECT": "opaque"
+    }
+  },
+  {
+    "argv": [
+      "${WORKSPACE}/evidence-6663/probe"
+    ],
+    "environment_delta": {
+      "LD_PRELOAD": "${WORKSPACE}/evidence-6663/libinterpose.so",
+      "QUERY_EFFECT": "interposition"
+    }
+  },
+  {
+    "argv": [
+      "${WORKSPACE}/evidence-6663/probe",
+      "unsafe-omit"
+    ],
+    "environment_delta": {
+      "LD_PRELOAD": "${WORKSPACE}/evidence-6663/libinterpose.so",
+      "QUERY_EFFECT": "interposition"
+    }
+  }
+]

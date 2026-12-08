@@ -1,0 +1,14 @@
+{
+  "status": "REFUSE",
+  "generated_candidate": false,
+  "stock_positive_semantic_control": true,
+  "stock_positive_certificate": false,
+  "binding": "Public query definitions require transitive runtime binding evidence",
+  "remaining": [
+    "runtime binding of the complete chain",
+    "valid live memory and indices",
+    "well-founded recursive topology",
+    "scheduler-to-Lean translation"
+  ],
+  "performance_gate": "NOT ENTERED"
+}

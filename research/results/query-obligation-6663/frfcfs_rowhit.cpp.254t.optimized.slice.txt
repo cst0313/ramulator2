@@ -1,0 +1,495 @@
+;; Function Ramulator::FRFCFSRowHitScheduler::get_best_request (_ZN9Ramulator21FRFCFSRowHitScheduler16get_best_requestERNS_9ReqBufferENS_11FunctionRefIFbRKNS_7RequestEEEE, funcdef_no=6524, decl_uid=193371, cgraph_uid=1667, symbol_order=2216)
+
+Removing basic block 45
+Removing basic block 46
+Removing basic block 47
+Removing basic block 48
+Removing basic block 49
+Removing basic block 50
+Removing basic block 51
+Removing basic block 52
+Removing basic block 53
+Removing basic block 54
+Removing basic block 55
+Removing basic block 56
+Removing basic block 57
+Removing basic block 58
+Removing basic block 59
+Removing basic block 60
+Removing basic block 61
+Removing basic block 62
+Removing basic block 63
+Removing basic block 64
+Removing basic block 65
+Removing basic block 66
+Removing basic block 67
+Removing basic block 68
+Removing basic block 69
+Removing basic block 70
+struct iterator Ramulator::FRFCFSRowHitScheduler::get_best_request (struct FRFCFSRowHitScheduler * const this, struct ReqBuffer & buffer, struct RequestFilterRef filter)
+{
+  const struct DRAMSpec & spec;
+  const _Bit_type __lmask;
+  const _Bit_type __lmask;
+  unsigned int SR.774;
+  _Bit_type * SR.773;
+  struct _List_node_base * it$_M_node;
+  struct _List_node_base * const candidate$_M_node;
+  struct _List_node_base * it$_M_node;
+  bool (*<T209eb>) (const void *, const struct Request &) filter$m_call;
+  bool cand_timing_ok;
+  struct iterator D.246845;
+  struct ControllerBase * _1;
+  int _2;
+  struct AddrVec_t * _3;
+  struct ControllerBase * _4;
+  struct DRAMDevice * _5;
+  int _7;
+  long int _8;
+  struct ControllerBase * _9;
+  struct DRAMDevice * _10;
+  int _11;
+  long int _12;
+  long int _15;
+  long int _17;
+  struct ControllerBase * _21;
+  int _22;
+  struct AddrVec_t * _23;
+  struct AddrVec_t * _26;
+  long int _27;
+  long int _28;
+  struct _List_node_base * _38;
+  int _41;
+  int pretmp_45;
+  int _50;
+  long unsigned int _52;
+  _Bit_type * _60;
+  bool _62;
+  struct _List_node_base * _63;
+  struct _List_node_base * _64;
+  bool _66;
+  long int _67;
+  int _69;
+  long int _70;
+  long int _72;
+  long int _73;
+  bool _75;
+  _Bit_type * _76;
+  const int _78;
+  unsigned int _79;
+  _Bit_type * _80;
+  long unsigned int _83;
+  long unsigned int _84;
+  long int __n.112_85;
+  long unsigned int _93;
+  struct _List_node_base * _94;
+  struct _List_node_base * _96;
+  const void * _97;
+  bool _98;
+  void * _99;
+  struct _List_node_base * _104;
+  value_type & _120;
+  struct ControllerBase * pretmp_122;
+  long int * pretmp_133;
+  long int _136;
+  long unsigned int _138;
+  unsigned int _141;
+  long unsigned int _145;
+  long unsigned int _146;
+  long unsigned int _147;
+  unsigned int _150;
+  struct ControllerBase * pretmp_152;
+  long unsigned int _155;
+  long unsigned int _156;
+  long unsigned int _157;
+  long unsigned int _160;
+  long int _165;
+  long unsigned int _166;
+  long unsigned int _167;
+  _Bit_type * _168;
+  unsigned int _173;
+  struct ControllerBase * _190;
+  int _192;
+  struct DRAMCommandMeta * _194;
+  long unsigned int _195;
+  const struct value_type & _196;
+  bool _197;
+  int _198;
+  BankTarget * _199;
+  long unsigned int _200;
+  const value_type & _201;
+  BankTarget _202;
+  struct DRAMDevice * _203;
+  const struct AddrVec_t * _204;
+  int _205;
+  _Bit_type * _206;
+  unsigned int _207;
+  _Bit_type * _208;
+  long int _209;
+  long int _210;
+  long int _211;
+  long int _212;
+  int _213;
+  long int __n.118_214;
+  long int * _217;
+  long unsigned int _218;
+  const value_type & _219;
+  long int _220;
+  long int _221;
+  long unsigned int _226;
+  long unsigned int _227;
+  long unsigned int _228;
+  long int _234;
+  long unsigned int _235;
+  long unsigned int _236;
+  _Bit_type * _237;
+  unsigned int _242;
+  struct ControllerBase * pretmp_249;
+  long unsigned int _256;
+  struct ControllerBase * pretmp_271;
+  struct ControllerBase * prephitmp_272;
+  int pretmp_273;
+  int pretmp_279;
+  int pretmp_280;
+  int prephitmp_281;
+  struct _List_node_base * _294;
+
+  <bb 2> [local count: 357913935]:
+  _52 = MEM[(const struct _List_base *)buffer_44(D)]._M_impl._M_node._M_size;
+  if (_52 == 0)
+    goto <bb 3>; [67.00%]
+  else
+    goto <bb 4>; [33.00%]
+
+  <bb 3> [local count: 239802337]:
+  _64 = &MEM[(struct list *)buffer_44(D)].D.159877._M_impl._M_node.D.157049;
+  goto <bb 44>; [100.00%]
+
+  <bb 4> [local count: 118111598]:
+  filter$m_call_101 = filter.m_call;
+  _60 = MEM[(struct vector *)this_46(D) + 248B].D.193359._M_impl.D.192833._M_start.D.39493._M_p;
+  SR.773_33 = MEM[(struct vector *)this_46(D) + 248B].D.193359._M_impl.D.192833._M_finish.D.39493._M_p;
+  SR.774_32 = MEM[(struct vector *)this_46(D) + 248B].D.193359._M_impl.D.192833._M_finish.D.39493._M_offset;
+  if (SR.773_33 != _60)
+    goto <bb 5>; [70.00%]
+  else
+    goto <bb 8>; [30.00%]
+
+  <bb 5> [local count: 82678119]:
+  _136 = SR.773_33 - _60;
+  _138 = (long unsigned int) _136;
+  __builtin_memset (_60, 0, _138);
+  if (SR.774_32 != 0)
+    goto <bb 7>; [50.00%]
+  else
+    goto <bb 6>; [50.00%]
+
+  <bb 6> [local count: 53386443]:
+  goto <bb 10>; [100.00%]
+
+  <bb 7> [local count: 41339060]:
+  _141 = 64 - SR.774_32;
+  __lmask_142 = 18446744073709551615 >> _141;
+  _145 = *SR.773_33;
+  _146 = ~__lmask_142;
+  _147 = _145 & _146;
+  *SR.773_33 = _147;
+  goto <bb 10>; [100.00%]
+
+  <bb 8> [local count: 35433479]:
+  if (SR.774_32 != 0)
+    goto <bb 9>; [66.00%]
+  else
+    goto <bb 6>; [34.00%]
+
+  <bb 9> [local count: 23386096]:
+  _150 = 64 - SR.774_32;
+  __lmask_151 = 18446744073709551615 >> _150;
+  _155 = *_60;
+  _156 = ~__lmask_151;
+  _157 = _155 & _156;
+  *_60 = _157;
+
+  <bb 10> [local count: 118111598]:
+  _63 = MEM[(struct list *)buffer_44(D)].D.159877._M_impl._M_node.D.157049._M_next;
+  _294 = &MEM[(struct list *)buffer_44(D)].D.159877._M_impl._M_node.D.157049;
+  if (_63 != _294)
+    goto <bb 11>; [89.00%]
+  else
+    goto <bb 42>; [11.00%]
+
+  <bb 11> [local count: 955630206]:
+  # it$_M_node_291 = PHI <_94(18), _63(10)>
+  _1 = this_46(D)->m_ctrl;
+  _2 = MEM[(struct Request *)it$_M_node_291 + 16B].final_command;
+  _3 = &MEM[(struct Request *)it$_M_node_291 + 16B].addr_vec;
+  _69 = Ramulator::ControllerBase::get_preq_command (_1, _2, _3);
+  MEM[(struct Request *)it$_M_node_291 + 16B].command = _69;
+  _4 = this_46(D)->m_ctrl;
+  _5 = &_4->m_device;
+  _7 = MEM[(struct Request *)it$_M_node_291 + 16B].final_command;
+  _8 = _4->D.191577.m_clk;
+  _75 = Ramulator::DRAMDevice::check_rowbuffer_hit (_5, _7, _3, _8);
+  if (_75 != 0)
+    goto <bb 13>; [33.00%]
+  else
+    goto <bb 12>; [67.00%]
+
+  <bb 12> [local count: 885857257]:
+  goto <bb 18>; [100.00%]
+
+  <bb 13> [local count: 315357966]:
+  _9 = this_46(D)->m_ctrl;
+  _10 = &_9->m_device;
+  _78 = Ramulator::DRAMDevice::get_flat_bank_id (_10, _3);
+  if (_78 >= 0)
+    goto <bb 14>; [59.00%]
+  else
+    goto <bb 12>; [41.00%]
+
+  <bb 14> [local count: 186061202]:
+  _80 = MEM[(const struct _Bit_iterator &)this_46(D) + 264].D.39493._M_p;
+  _79 = MEM[(const struct _Bit_iterator &)this_46(D) + 264].D.39493._M_offset;
+  _76 = MEM[(const struct vector *)this_46(D) + 248B].D.193359._M_impl.D.192833._M_start.D.39493._M_p;
+  _73 = _80 - _76;
+  _72 = _73 * 8;
+  _70 = (long int) _79;
+  _67 = _70 + _72;
+  _11 = (int) _67;
+  if (_11 > _78)
+    goto <bb 15>; [50.00%]
+  else
+    goto <bb 12>; [50.00%]
+
+  <bb 15> [local count: 93030600]:
+  __n.112_85 = (long int) _78;
+  _165 = __n.112_85 >> 6;
+  _166 = (long unsigned int) _165;
+  _167 = _166 * 8;
+  _168 = _76 + _167;
+  _50 = _78 & 63;
+  _173 = (unsigned int) _50;
+  _160 = 1 << _173;
+  _83 = *_168;
+  _84 = _83 & _160;
+  pretmp_133 = MEM[(struct vector *)this_46(D) + 288B].D.172892._M_impl.D.172235._M_start;
+  _256 = _78 w* 8;
+  _120 = pretmp_133 + _256;
+  if (_84 == 0)
+    goto <bb 17>; [50.00%]
+  else
+    goto <bb 16>; [50.00%]
+
+  <bb 16> [local count: 46515301]:
+  _12 = MEM[(struct Request *)it$_M_node_291 + 16B].arrive;
+  _15 = *_120;
+  if (_12 < _15)
+    goto <bb 17>; [50.00%]
+  else
+    goto <bb 12>; [50.00%]
+
+  <bb 17> [local count: 69772951]:
+  _93 = _83 | _160;
+  *_168 = _93;
+  _17 = MEM[(struct Request *)it$_M_node_291 + 16B].arrive;
+  *_120 = _17;
+
+  <bb 18> [local count: 955630208]:
+  _94 = it$_M_node_291->_M_next;
+  if (_94 != _294)
+    goto <bb 11>; [89.00%]
+  else
+    goto <bb 19>; [11.00%]
+
+  <bb 19> [local count: 105119322]:
+  _96 = MEM[(struct list *)buffer_44(D)].D.159877._M_impl._M_node.D.157049._M_next;
+  if (_96 != _294)
+    goto <bb 20>; [100.00%]
+  else
+    goto <bb 42>; [0.00%]
+
+  <bb 20> [local count: 955630238]:
+  # cand_timing_ok_289 = PHI <cand_timing_ok_29(41), 0(19)>
+  # it$_M_node_265 = PHI <_104(41), _96(19)>
+  # candidate$_M_node_264 = PHI <candidate$_M_node_16(41), _294(19)>
+  if (filter$m_call_101 != 0B)
+    goto <bb 22>; [82.57%]
+  else
+    goto <bb 21>; [17.43%]
+
+  <bb 21> [local count: 695239158]:
+  _190 = MEM[(const struct FRFCFSRowHitScheduler *)this_46(D)].m_ctrl;
+  spec_191 = _190->m_device.m_spec;
+  _192 = MEM[(const struct Request &)it$_M_node_265 + 16].command;
+  _194 = MEM[(const struct vector *)spec_191 + 576B].D.169040._M_impl.D.168378._M_start;
+  _195 = _192 w* 6;
+  _196 = _194 + _195;
+  _197 = _196->is_closing;
+  if (_197 != 0)
+    goto <bb 24>; [66.00%]
+  else
+    goto <bb 36>; [34.00%]
+
+  <bb 22> [local count: 789063889]:
+  _99 = &MEM[(struct __aligned_membuf *)it$_M_node_265 + 16B]._M_storage;
+  _97 = filter.m_obj;
+  _98 = filter$m_call_101 (_97, _99);
+  if (_98 != 0)
+    goto <bb 21>; [67.00%]
+  else
+    goto <bb 23>; [33.00%]
+
+  <bb 23> [local count: 260391082]:
+  goto <bb 34>; [100.00%]
+
+  <bb 24> [local count: 458857841]:
+  _198 = MEM[(const struct Request &)it$_M_node_265 + 16].final_command;
+  if (_192 == _198)
+    goto <bb 36>; [20.97%]
+  else
+    goto <bb 25>; [79.03%]
+
+  <bb 25> [local count: 362635351]:
+  _199 = MEM[(const struct vector *)spec_191 + 600B].D.170053._M_impl.D.169391._M_start;
+  _200 = _192 w* 4;
+  _201 = _199 + _200;
+  _202 = *_201;
+  if (_202 != 0)
+    goto <bb 36>; [51.12%]
+  else
+    goto <bb 26>; [48.88%]
+
+  <bb 26> [local count: 177256158]:
+  _203 = &_190->m_device;
+  _204 = &MEM[(const struct Request &)it$_M_node_265 + 16].addr_vec;
+  _205 = Ramulator::DRAMDevice::get_flat_bank_id (_203, _204);
+  if (_205 < 0)
+    goto <bb 27>; [26.36%]
+  else
+    goto <bb 28>; [73.64%]
+
+  <bb 27> [local count: 46724723]:
+  pretmp_152 = this_46(D)->m_ctrl;
+  pretmp_45 = MEM[(struct Request *)it$_M_node_265 + 16B].command;
+  goto <bb 36>; [100.00%]
+
+  <bb 28> [local count: 130531435]:
+  _206 = MEM[(const struct _Bit_iterator &)this_46(D) + 264].D.39493._M_p;
+  _207 = MEM[(const struct _Bit_iterator &)this_46(D) + 264].D.39493._M_offset;
+  _208 = MEM[(const struct vector *)this_46(D) + 248B].D.193359._M_impl.D.192833._M_start.D.39493._M_p;
+  _209 = _206 - _208;
+  _210 = _209 * 8;
+  _211 = (long int) _207;
+  _212 = _210 + _211;
+  _213 = (int) _212;
+  if (_205 >= _213)
+    goto <bb 29>; [34.00%]
+  else
+    goto <bb 30>; [66.00%]
+
+  <bb 29> [local count: 44380688]:
+  pretmp_122 = this_46(D)->m_ctrl;
+  pretmp_279 = MEM[(struct Request *)it$_M_node_265 + 16B].command;
+  goto <bb 36>; [100.00%]
+
+  <bb 30> [local count: 86150746]:
+  __n.118_214 = (long int) _205;
+  _234 = __n.118_214 >> 6;
+  _235 = (long unsigned int) _234;
+  _236 = _235 * 8;
+  _237 = _208 + _236;
+  _41 = _205 & 63;
+  _242 = (unsigned int) _41;
+  _226 = 1 << _242;
+  _227 = *_237;
+  _228 = _226 & _227;
+  if (_228 != 0)
+    goto <bb 32>; [66.00%]
+  else
+    goto <bb 31>; [34.00%]
+
+  <bb 31> [local count: 29291254]:
+  pretmp_271 = this_46(D)->m_ctrl;
+  pretmp_280 = MEM[(struct Request *)it$_M_node_265 + 16B].command;
+  goto <bb 36>; [100.00%]
+
+  <bb 32> [local count: 56859494]:
+  _217 = MEM[(const struct vector *)this_46(D) + 288B].D.172892._M_impl.D.172235._M_start;
+  _218 = _205 w* 8;
+  _219 = _217 + _218;
+  _220 = *_219;
+  _221 = MEM[(const struct Request &)it$_M_node_265 + 16].arrive;
+  if (_220 <= _221)
+    goto <bb 33>; [99.65%]
+  else
+    goto <bb 35>; [0.35%]
+
+  <bb 33> [local count: 56660058]:
+
+  <bb 34> [local count: 56660058]:
+  goto <bb 41>; [100.00%]
+
+  <bb 35> [local count: 199436]:
+  pretmp_249 = this_46(D)->m_ctrl;
+  pretmp_273 = MEM[(struct Request *)it$_M_node_265 + 16B].command;
+
+  <bb 36> [local count: 465810237]:
+  # prephitmp_272 = PHI <pretmp_249(35), _190(24), pretmp_271(31), pretmp_152(27), pretmp_122(29), _190(25), _190(21)>
+  # prephitmp_281 = PHI <pretmp_273(35), _192(24), pretmp_280(31), pretmp_45(27), pretmp_279(29), _192(25), _192(21)>
+  if (candidate$_M_node_264 == _294)
+    goto <bb 37>; [17.43%]
+  else
+    goto <bb 38>; [82.57%]
+
+  <bb 37> [local count: 81190724]:
+  _21 = this_46(D)->m_ctrl;
+  _22 = MEM[(struct Request *)it$_M_node_265 + 16B].command;
+  _23 = &MEM[(struct Request *)it$_M_node_265 + 16B].addr_vec;
+  _66 = Ramulator::ControllerBase::check_timing (_21, _22, _23);
+  goto <bb 41>; [100.00%]
+
+  <bb 38> [local count: 384619512]:
+  _26 = &MEM[(struct Request *)it$_M_node_265 + 16B].addr_vec;
+  _62 = Ramulator::ControllerBase::check_timing (prephitmp_272, prephitmp_281, _26);
+  if (_62 != cand_timing_ok_289)
+    goto <bb 39>; [66.00%]
+  else
+    goto <bb 40>; [34.00%]
+
+  <bb 39> [local count: 253848877]:
+  if (_62 != 0)
+    goto <bb 41>; [50.00%]
+  else
+    goto <bb 33>; [50.00%]
+
+  <bb 40> [local count: 130770636]:
+  _27 = MEM[(struct Request *)it$_M_node_265 + 16B].arrive;
+  _28 = MEM[(struct Request *)candidate$_M_node_264 + 16B].arrive;
+  if (_27 < _28)
+    goto <bb 41>; [50.00%]
+  else
+    goto <bb 23>; [50.00%]
+
+  <bb 41> [local count: 955630241]:
+  # cand_timing_ok_29 = PHI <cand_timing_ok_289(34), cand_timing_ok_289(40), _66(37), _62(39)>
+  # candidate$_M_node_16 = PHI <candidate$_M_node_264(34), it$_M_node_265(40), it$_M_node_265(37), it$_M_node_265(39)>
+  _104 = it$_M_node_265->_M_next;
+  if (_104 != _294)
+    goto <bb 20>; [89.00%]
+  else
+    goto <bb 43>; [11.00%]
+
+  <bb 42> [local count: 0]:
+
+  <bb 43> [local count: 118111602]:
+  # candidate$_M_node_263 = PHI <candidate$_M_node_16(41), _294(42)>
+
+  <bb 44> [local count: 357913939]:
+  # _38 = PHI <_64(3), candidate$_M_node_263(43)>
+  D.246845._M_node = _38;
+  return D.246845;
+
+}
+
+
+

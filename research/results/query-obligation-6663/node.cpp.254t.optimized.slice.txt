@@ -1,0 +1,121 @@
+;; Function Ramulator::DRAMNode::check_timing (_ZN9Ramulator8DRAMNode12check_timingEiRKSt6vectorIiSaIiEEl, funcdef_no=5528, decl_uid=135490, cgraph_uid=1331, symbol_order=1785)
+
+bool Ramulator::DRAMNode::check_timing (struct DRAMNode * const this, int command, const struct AddrVec_t & addr_vec, Clk_t clk)
+{
+  unsigned long ivtmp.1116;
+  bool timing_ok;
+  int child_id;
+  long int _2;
+  struct unique_ptr * _3;
+  bool _4;
+  int _5;
+  int _6;
+  void * _9;
+  bool _10;
+  bool iftmp.183_11;
+  bool _13;
+  bool _19;
+  const struct unique_ptr * _20;
+  const struct unique_ptr * _24;
+  long int * _27;
+  value_type & _28;
+  bool _30;
+  int * _31;
+  long unsigned int _32;
+  const value_type & _33;
+  struct DRAMNode * _34;
+  struct DRAMNode * _36;
+  long unsigned int _37;
+  struct value_type & _38;
+  long int * _43;
+  long unsigned int _44;
+  value_type & _45;
+  long int _46;
+  bool _47;
+  bool _48;
+  bool _49;
+
+  <bb 2> [local count: 101233002]:
+  _43 = MEM[(struct vector *)this_12(D) + 56B].D.133437._M_impl.D.132780._M_start;
+  _44 = command_17(D) w* 8;
+  _45 = _43 + _44;
+  _46 = *_45;
+  _47 = clk_21(D) < _46;
+  _48 = _46 != -1;
+  _49 = _47 & _48;
+  if (_49 != 0)
+    goto <bb 11>; [2.42%]
+  else
+    goto <bb 3>; [97.58%]
+
+  <bb 3> [local count: 98787617]:
+  _31 = MEM[(const struct vector *)addr_vec_23(D)].D.120016._M_impl.D.119359._M_start;
+
+  <bb 4> [local count: 1047804518]:
+  # this_53 = PHI <_36(10), this_12(D)(3)>
+  _5 = this_53->m_level;
+  _6 = _5 + 1;
+  _32 = _6 w* 4;
+  _33 = _31 + _32;
+  child_id_25 = *_33;
+  _24 = MEM[(const struct unique_ptr * const &)this_53 + 8];
+  _20 = MEM[(const struct unique_ptr * const &)this_53 + 16];
+  if (_20 == _24)
+    goto <bb 11>; [3.66%]
+  else
+    goto <bb 5>; [96.34%]
+
+  <bb 5> [local count: 1009454871]:
+  if (child_id_25 == -1)
+    goto <bb 6>; [3.66%]
+  else
+    goto <bb 10>; [96.34%]
+
+  <bb 6> [local count: 36946049]:
+  ivtmp.1116_1 = (unsigned long) _24;
+
+  <bb 7> [local count: 130990540]:
+  # timing_ok_51 = PHI <iftmp.183_11(9), 1(6)>
+  # ivtmp.1116_29 = PHI <ivtmp.1116_41(9), ivtmp.1116_1(6)>
+  if (timing_ok_51 != 0)
+    goto <bb 8>; [33.00%]
+  else
+    goto <bb 9>; [67.00%]
+
+  <bb 8> [local count: 43226878]:
+  _9 = (void *) ivtmp.1116_29;
+  _34 = MEM[(struct DRAMNode * const &)_9];
+  _30 = Ramulator::DRAMNode::_ZN9Ramulator8DRAMNode12check_timingEiRKSt6vectorIiSaIiEEl.localalias (_34, command_17(D), addr_vec_23(D), clk_21(D));
+
+  <bb 9> [local count: 130990540]:
+  # iftmp.183_11 = PHI <_30(8), timing_ok_51(7)>
+  ivtmp.1116_41 = ivtmp.1116_29 + 8;
+  _3 = (struct unique_ptr *) ivtmp.1116_41;
+  if (_3 != _20)
+    goto <bb 7>; [78.00%]
+  else
+    goto <bb 11>; [22.00%]
+
+  <bb 10> [local count: 972508822]:
+  _37 = child_id_25 w* 8;
+  _38 = _24 + _37;
+  _36 = MEM[(struct DRAMNode * const &)_38];
+  _27 = MEM[(struct vector *)_36 + 56B].D.133437._M_impl.D.132780._M_start;
+  _28 = _27 + _44;
+  _2 = *_28;
+  _19 = _2 > clk_21(D);
+  _4 = _2 != -1;
+  _13 = _4 & _19;
+  if (_13 != 0)
+    goto <bb 11>; [2.42%]
+  else
+    goto <bb 4>; [97.58%]
+
+  <bb 11> [local count: 101233004]:
+  # _10 = PHI <0(2), 1(4), iftmp.183_11(9), _49(10)>
+  return _10;
+
+}
+
+
+

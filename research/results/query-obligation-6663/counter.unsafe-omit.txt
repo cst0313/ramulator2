@@ -1,0 +1,5 @@
+public_identity_equal 1
+command 0
+eligible 1
+winner 0
+effects 0 arrival 1 cookie 0

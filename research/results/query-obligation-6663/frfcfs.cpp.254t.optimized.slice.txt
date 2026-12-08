@@ -1,0 +1,261 @@
+;; Function Ramulator::FRFCFSScheduler::get_best_request (_ZN9Ramulator15FRFCFSScheduler16get_best_requestERNS_9ReqBufferENS_11FunctionRefIFbRKNS_7RequestEEEE, funcdef_no=6761, decl_uid=203168, cgraph_uid=1751, symbol_order=2306)
+
+Removing basic block 22
+Removing basic block 26
+Removing basic block 27
+Removing basic block 28
+Removing basic block 29
+Removing basic block 30
+Removing basic block 31
+Removing basic block 32
+Removing basic block 33
+Removing basic block 34
+Removing basic block 35
+Removing basic block 36
+Removing basic block 37
+Removing basic block 38
+Removing basic block 40
+struct iterator Ramulator::FRFCFSScheduler::get_best_request (struct FRFCFSScheduler * const this, struct ReqBuffer & buffer, struct RequestFilterRef filter)
+{
+  unsigned long ivtmp.2073;
+  uint64_t this__audit_hash_lsm.2069;
+  long unsigned int v;
+  const long unsigned int D.272080[5];
+  struct _List_node_base * it$_M_node;
+  struct _List_node_base * const candidate$_M_node;
+  bool (*<T2232d>) (const void *, const struct Request &) filter$m_call;
+  bool cand_timing_ok;
+  struct iterator D.260644;
+  int _1;
+  struct ControllerBase * _2;
+  int _3;
+  struct AddrVec_t * _4;
+  struct ControllerBase * _5;
+  int _6;
+  void * _8;
+  long int _9;
+  long int _10;
+  unsigned long _12;
+  bool _20;
+  long unsigned int _23;
+  const void * _25;
+  int _27;
+  struct _List_node_base * _32;
+  bool _34;
+  struct _List_node_base * _35;
+  struct _List_node_base * _36;
+  const char * _37;
+  bool _39;
+  void * _41;
+  struct _List_node_base * _47;
+  long unsigned int _52;
+  long unsigned int _53;
+  struct ControllerBase * _54;
+  long int _55;
+  long unsigned int _56;
+  long int _57;
+  long unsigned int _58;
+  long int _59;
+  long unsigned int _60;
+  long unsigned int _62;
+  long unsigned int _67;
+  long long unsigned int _68;
+  const char * _81;
+  const char * _85;
+  bool iftmp.99_87;
+  int pretmp_92;
+  int prephitmp_94;
+  long unsigned int prephitmp_95;
+  struct ControllerBase * prephitmp_100;
+  int prephitmp_102;
+  struct ControllerBase * pretmp_103;
+  struct ControllerBase * pretmp_104;
+  int pretmp_105;
+
+  <bb 2> [local count: 352571934]:
+  filter$m_call_46 = filter.m_call;
+  _23 = MEM[(const struct _List_base *)buffer_19(D)]._M_impl._M_node._M_size;
+  if (_23 == 0)
+    goto <bb 3>; [50.00%]
+  else
+    goto <bb 4>; [50.00%]
+
+  <bb 3> [local count: 176285967]:
+  _36 = &MEM[(struct list *)buffer_19(D)].D.167492._M_impl._M_node.D.164664;
+  D.260644._M_node = _36;
+  goto <bb 25>; [100.00%]
+
+  <bb 4> [local count: 176285967]:
+  _1 = this_22(D)->mode;
+  if (_1 != 0)
+    goto <bb 5>; [33.00%]
+  else
+    goto <bb 6>; [67.00%]
+
+  <bb 5> [local count: 58174370]:
+  D.260644 = Ramulator::FRFCFSScheduler::grouped (this_22(D), buffer_19(D), filter); [tail call]
+  goto <bb 25>; [100.00%]
+
+  <bb 6> [local count: 118111597]:
+  _32 = &MEM[(struct list *)buffer_19(D)].D.167492._M_impl._M_node.D.164664;
+  _35 = MEM[(struct list *)buffer_19(D)].D.167492._M_impl._M_node.D.164664._M_next;
+  if (_32 != _35)
+    goto <bb 7>; [89.00%]
+  else
+    goto <bb 24>; [11.00%]
+
+  <bb 7> [local count: 955630223]:
+  # cand_timing_ok_14 = PHI <cand_timing_ok_11(23), 0(6)>
+  # candidate$_M_node_83 = PHI <candidate$_M_node_43(23), _32(6)>
+  # it$_M_node_21 = PHI <_47(23), _35(6)>
+  _2 = this_22(D)->m_ctrl;
+  _3 = MEM[(struct Request *)it$_M_node_21 + 16B].final_command;
+  _4 = &MEM[(struct Request *)it$_M_node_21 + 16B].addr_vec;
+  _27 = Ramulator::ControllerBase::get_preq_command (_2, _3, _4);
+  MEM[(struct Request *)it$_M_node_21 + 16B].command = _27;
+  if (filter$m_call_46 == 0B)
+    goto <bb 8>; [30.00%]
+  else
+    goto <bb 9>; [70.00%]
+
+  <bb 8> [local count: 286689064]:
+  _37 = this_22(D)->audit_path;
+  pretmp_103 = this_22(D)->m_ctrl;
+  if (_37 == 0B)
+    goto <bb 16>; [18.09%]
+  else
+    goto <bb 13>; [81.91%]
+
+  <bb 9> [local count: 668941161]:
+  _41 = &MEM[(struct __aligned_membuf *)it$_M_node_21 + 16B]._M_storage;
+  _25 = filter.m_obj;
+  _20 = filter$m_call_46 (_25, _41);
+  if (_20 != 0)
+    goto <bb 10>; [50.00%]
+  else
+    goto <bb 11>; [50.00%]
+
+  <bb 10> [local count: 334470581]:
+  _81 = this_22(D)->audit_path;
+  pretmp_104 = this_22(D)->m_ctrl;
+  pretmp_105 = MEM[(struct Request *)it$_M_node_21 + 16B].command;
+  if (_81 == 0B)
+    goto <bb 16>; [18.09%]
+  else
+    goto <bb 13>; [81.91%]
+
+  <bb 11> [local count: 334470578]:
+  _85 = this_22(D)->audit_path;
+  if (_85 == 0B)
+    goto <bb 20>; [18.09%]
+  else
+    goto <bb 12>; [81.91%]
+
+  <bb 12> [local count: 273964850]:
+  pretmp_92 = MEM[(struct Request *)it$_M_node_21 + 16B].command;
+
+  <bb 13> [local count: 782756714]:
+  # iftmp.99_87 = PHI <_20(12), 1(8), _20(10)>
+  # prephitmp_94 = PHI <pretmp_92(12), _27(8), pretmp_105(10)>
+  # prephitmp_95 = PHI <0(12), 1(8), 1(10)>
+  _52 = this_22(D)->audit_calls;
+  _53 = _52 + 1;
+  this_22(D)->audit_calls = _53;
+  _54 = this_22(D)->m_ctrl;
+  _55 = _54->D.199192.m_clk;
+  _56 = (long unsigned int) _55;
+  D.272080[0] = _56;
+  _57 = MEM[(const struct Request &)it$_M_node_21 + 16].addr;
+  _58 = (long unsigned int) _57;
+  D.272080[1] = _58;
+  _59 = MEM[(const struct Request &)it$_M_node_21 + 16].arrive;
+  _60 = (long unsigned int) _59;
+  D.272080[2] = _60;
+  _62 = (long unsigned int) prephitmp_94;
+  D.272080[3] = _62;
+  D.272080[4] = prephitmp_95;
+  this__audit_hash_lsm.2069_45 = this_22(D)->audit_hash;
+  ivtmp.2073_106 = (unsigned long) &D.272080;
+  _12 = ivtmp.2073_106 + 40;
+
+  <bb 14> [local count: 3912844511]:
+  # this__audit_hash_lsm.2069_91 = PHI <_68(14), this__audit_hash_lsm.2069_45(13)>
+  # ivtmp.2073_108 = PHI <ivtmp.2073_107(14), ivtmp.2073_106(13)>
+  _8 = (void *) ivtmp.2073_108;
+  v_65 = MEM[(const long unsigned int *)_8];
+  _67 = v_65 ^ this__audit_hash_lsm.2069_91;
+  _68 = _67 * 1099511628211;
+  ivtmp.2073_107 = ivtmp.2073_108 + 8;
+  if (_12 != ivtmp.2073_107)
+    goto <bb 14>; [83.33%]
+  else
+    goto <bb 15>; [16.67%]
+
+  <bb 15> [local count: 782756715]:
+  this_22(D)->audit_hash = _68;
+  D.272080 ={v} {CLOBBER(eol)};
+  if (iftmp.99_87 != 0)
+    goto <bb 16>; [67.50%]
+  else
+    goto <bb 20>; [32.50%]
+
+  <bb 16> [local count: 640272249]:
+  # prephitmp_100 = PHI <_54(15), pretmp_103(8), pretmp_104(10)>
+  # prephitmp_102 = PHI <prephitmp_94(15), _27(8), pretmp_105(10)>
+  if (_32 == candidate$_M_node_83)
+    goto <bb 17>; [17.43%]
+  else
+    goto <bb 18>; [82.57%]
+
+  <bb 17> [local count: 111599454]:
+  _5 = this_22(D)->m_ctrl;
+  _6 = MEM[(struct Request *)it$_M_node_21 + 16B].command;
+  _39 = Ramulator::ControllerBase::check_timing (_5, _6, _4);
+  goto <bb 23>; [100.00%]
+
+  <bb 18> [local count: 528672796]:
+  _34 = Ramulator::ControllerBase::check_timing (prephitmp_100, prephitmp_102, _4);
+  if (cand_timing_ok_14 != _34)
+    goto <bb 19>; [66.00%]
+  else
+    goto <bb 21>; [34.00%]
+
+  <bb 19> [local count: 348924044]:
+  if (_34 != 0)
+    goto <bb 23>; [50.00%]
+  else
+    goto <bb 20>; [50.00%]
+
+  <bb 20> [local count: 174462022]:
+  goto <bb 23>; [100.00%]
+
+  <bb 21> [local count: 179748752]:
+  _9 = MEM[(struct Request *)it$_M_node_21 + 16B].arrive;
+  _10 = MEM[(struct Request *)candidate$_M_node_83 + 16B].arrive;
+  if (_9 < _10)
+    goto <bb 22>; [50.00%]
+  else
+    goto <bb 23>; [50.00%]
+
+  <bb 22> [local count: 89874376]:
+
+  <bb 23> [local count: 955630227]:
+  # cand_timing_ok_11 = PHI <_34(21), _39(17), _34(19), cand_timing_ok_14(20), _34(22)>
+  # candidate$_M_node_43 = PHI <candidate$_M_node_83(21), it$_M_node_21(17), it$_M_node_21(19), candidate$_M_node_83(20), it$_M_node_21(22)>
+  _47 = it$_M_node_21->_M_next;
+  if (_32 != _47)
+    goto <bb 7>; [89.00%]
+  else
+    goto <bb 24>; [11.00%]
+
+  <bb 24> [local count: 118111601]:
+  # candidate$_M_node_31 = PHI <candidate$_M_node_43(23), _35(6)>
+  D.260644._M_node = candidate$_M_node_31;
+
+  <bb 25> [local count: 352571934]:
+  return D.260644;
+
+}
+
+
+

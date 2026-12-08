@@ -1,0 +1,6 @@
+public_identity_equal 1
+command 0
+eligible 1
+effect opaque
+winner 0
+effects 1 arrival 1 cookie 41

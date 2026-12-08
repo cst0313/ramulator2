@@ -1,0 +1,18 @@
+;; Function Ramulator::ControllerBase::check_timing (_ZN9Ramulator14ControllerBase12check_timingEiRKSt6vectorIiSaIiEE, funcdef_no=7876, decl_uid=185257, cgraph_uid=2293, symbol_order=3376)
+
+bool Ramulator::ControllerBase::check_timing (struct ControllerBase * const this, int command, const struct AddrVec_t & addr_vec)
+{
+  struct DRAMDevice * _1;
+  long int _2;
+  bool _8;
+
+  <bb 2> [local count: 1073741824]:
+  _1 = &this_3(D)->m_device;
+  _2 = this_3(D)->D.191523.m_clk;
+  _8 = Ramulator::DRAMDevice::check_timing (_1, command_5(D), addr_vec_6(D), _2); [tail call]
+  return _8;
+
+}
+
+
+

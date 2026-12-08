@@ -1,0 +1,44 @@
+{
+  "stock": {
+    "original": "public_identity_equal 1\ncommand 0\neligible 1\nwinner 0\neffects 0 arrival 1 cookie 0\n",
+    "unsafe_omit": "public_identity_equal 1\ncommand 0\neligible 1\nwinner 0\neffects 0 arrival 1 cookie 0\n",
+    "same_full_observation": true,
+    "production_decision": "REFUSE",
+    "reason": "No nonpreemptible transitive binding and termination certificate"
+  },
+  "counter": {
+    "original": "public_identity_equal 1\ncommand 0\neligible 1\neffect counter\nwinner 0\neffects 1 arrival 1 cookie 0\n",
+    "unsafe_omit": "public_identity_equal 1\ncommand 0\neligible 1\nwinner 0\neffects 0 arrival 1 cookie 0\n",
+    "same_full_observation": false,
+    "production_decision": "REFUSE",
+    "reason": "No nonpreemptible transitive binding and termination certificate"
+  },
+  "exception": {
+    "original": "public_identity_equal 1\ncommand 0\neligible 1\neffect exception\nexception query exception\neffects 1 arrival 1 cookie 0\n",
+    "unsafe_omit": "public_identity_equal 1\ncommand 0\neligible 1\nwinner 0\neffects 0 arrival 1 cookie 0\n",
+    "same_full_observation": false,
+    "production_decision": "REFUSE",
+    "reason": "No nonpreemptible transitive binding and termination certificate"
+  },
+  "arrival": {
+    "original": "public_identity_equal 1\ncommand 0\neligible 1\neffect arrival\nwinner 1\neffects 1 arrival 3 cookie 0\n",
+    "unsafe_omit": "public_identity_equal 1\ncommand 0\neligible 1\nwinner 0\neffects 0 arrival 1 cookie 0\n",
+    "same_full_observation": false,
+    "production_decision": "REFUSE",
+    "reason": "No nonpreemptible transitive binding and termination certificate"
+  },
+  "opaque": {
+    "original": "public_identity_equal 1\ncommand 0\neligible 1\neffect opaque\nwinner 0\neffects 1 arrival 1 cookie 41\n",
+    "unsafe_omit": "public_identity_equal 1\ncommand 0\neligible 1\nwinner 0\neffects 0 arrival 1 cookie 0\n",
+    "same_full_observation": false,
+    "production_decision": "REFUSE",
+    "reason": "No nonpreemptible transitive binding and termination certificate"
+  },
+  "interposition": {
+    "original": "public_identity_equal 1\ncommand 0\neligible 1\neffect interposition\nwinner 0\neffects 1 arrival 1 cookie 0\n",
+    "unsafe_omit": "public_identity_equal 1\ncommand 0\neligible 1\nwinner 0\neffects 0 arrival 1 cookie 0\n",
+    "same_full_observation": false,
+    "production_decision": "REFUSE",
+    "reason": "No nonpreemptible transitive binding and termination certificate"
+  }
+}

@@ -1,5 +1,7 @@
 # Codex handoff for the next bounded cycle
 
+Continuation update, 8 December 2026: the imported bundle is `publication-and-results.bundle`. The old bundle name and initial push instructions below are historical. Read `github-publication.md` for the published commit mapping and `query-obligation-cycle.md` for the completed bounded compiler/native refusal cycle. Both offline and published histories are preserved on `research/codex-next`; no generated candidate passed the performance gate.
+
 8 December 2026. Read the current headquarters, ledger and journal before choosing or starting work; they supersede this handoff. This is authorization for the requested bounded continuation, not a restart of the paused recurring task.
 
 Read the current Ramulator Research Headquarters, Ramulator Experiment Ledger and Ramulator Research Run Journal in the user's project. Their private links are intentionally not embedded in this public repository handoff.

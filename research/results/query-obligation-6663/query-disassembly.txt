@@ -1,0 +1,73 @@
+0000000000002250 <Ramulator::DRAMNode::check_timing(int, std::vector<int, std::allocator<int> > const&, long)@plt>:
+    2250:	d00000f0 	adrp	x16, 20000 <std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()@@Base+0x1bac0>
+    2254:	f9405e11 	ldr	x17, [x16, #184]
+    2258:	9102e210 	add	x16, x16, #0xb8
+    225c:	d61f0220 	br	x17
+
+
+0000000000002540 <Ramulator::DRAMNode::check_timing(int, std::vector<int, std::allocator<int> > const&, long)>:
+    2540:	a9bc7bfd 	stp	x29, x30, [sp, #-64]!
+    2544:	aa0003e4 	mov	x4, x0
+    2548:	937d7c27 	sbfiz	x7, x1, #3, #32
+    254c:	910003fd 	mov	x29, sp
+    2550:	f9401c00 	ldr	x0, [x0, #56]
+    2554:	a9025bf5 	stp	x21, x22, [sp, #32]
+    2558:	2a0103f6 	mov	w22, w1
+    255c:	f861d800 	ldr	x0, [x0, w1, sxtw #3]
+    2560:	f9001bf7 	str	x23, [sp, #48]
+    2564:	aa0203f7 	mov	x23, x2
+    2568:	eb00007f 	cmp	x3, x0
+    256c:	1a9fa7e2 	cset	w2, lt	// lt = tstop
+    2570:	b100041f 	cmn	x0, #0x1
+    2574:	1a9f07e1 	cset	w1, ne	// ne = any
+    2578:	0a010040 	and	w0, w2, w1
+    257c:	6a01005f 	tst	w2, w1
+    2580:	540004e1 	b.ne	261c <Ramulator::DRAMNode::check_timing(int, std::vector<int, std::allocator<int> > const&, long)+0xdc>  // b.any
+    2584:	aa0303f5 	mov	x21, x3
+    2588:	a90153f3 	stp	x19, x20, [sp, #16]
+    258c:	f94002e3 	ldr	x3, [x23]
+    2590:	14000009 	b	25b4 <Ramulator::DRAMNode::check_timing(int, std::vector<int, std::allocator<int> > const&, long)+0x74>
+    2594:	3100049f 	cmn	w4, #0x1
+    2598:	54000260 	b.eq	25e4 <Ramulator::DRAMNode::check_timing(int, std::vector<int, std::allocator<int> > const&, long)+0xa4>  // b.none
+    259c:	f864d8c4 	ldr	x4, [x6, w4, sxtw #3]
+    25a0:	f9401c85 	ldr	x5, [x4, #56]
+    25a4:	f86768a5 	ldr	x5, [x5, x7]
+    25a8:	eb1500bf 	cmp	x5, x21
+    25ac:	ba41c8a4 	ccmn	x5, #0x1, #0x4, gt
+    25b0:	54000101 	b.ne	25d0 <Ramulator::DRAMNode::check_timing(int, std::vector<int, std::allocator<int> > const&, long)+0x90>  // b.any
+    25b4:	a940d086 	ldp	x6, x20, [x4, #8]
+    25b8:	b9402885 	ldr	w5, [x4, #40]
+    25bc:	110004a5 	add	w5, w5, #0x1
+    25c0:	b865d864 	ldr	w4, [x3, w5, sxtw #2]
+    25c4:	eb06029f 	cmp	x20, x6
+    25c8:	54fffe61 	b.ne	2594 <Ramulator::DRAMNode::check_timing(int, std::vector<int, std::allocator<int> > const&, long)+0x54>  // b.any
+    25cc:	52800020 	mov	w0, #0x1                   	// #1
+    25d0:	a94153f3 	ldp	x19, x20, [sp, #16]
+    25d4:	a9425bf5 	ldp	x21, x22, [sp, #32]
+    25d8:	f9401bf7 	ldr	x23, [sp, #48]
+    25dc:	a8c47bfd 	ldp	x29, x30, [sp], #64
+    25e0:	d65f03c0 	ret
+    25e4:	aa0603f3 	mov	x19, x6
+    25e8:	52800020 	mov	w0, #0x1                   	// #1
+    25ec:	370000a0 	tbnz	w0, #0, 2600 <Ramulator::DRAMNode::check_timing(int, std::vector<int, std::allocator<int> > const&, long)+0xc0>
+    25f0:	91002273 	add	x19, x19, #0x8
+    25f4:	eb13029f 	cmp	x20, x19
+    25f8:	54fffec0 	b.eq	25d0 <Ramulator::DRAMNode::check_timing(int, std::vector<int, std::allocator<int> > const&, long)+0x90>  // b.none
+    25fc:	3607ffa0 	tbz	w0, #0, 25f0 <Ramulator::DRAMNode::check_timing(int, std::vector<int, std::allocator<int> > const&, long)+0xb0>
+    2600:	f9400260 	ldr	x0, [x19]
+    2604:	aa1503e3 	mov	x3, x21
+    2608:	aa1703e2 	mov	x2, x23
+    260c:	2a1603e1 	mov	w1, w22
+    2610:	97ffffcc 	bl	2540 <Ramulator::DRAMNode::check_timing(int, std::vector<int, std::allocator<int> > const&, long)>
+    2614:	12001c00 	and	w0, w0, #0xff
+    2618:	17fffff6 	b	25f0 <Ramulator::DRAMNode::check_timing(int, std::vector<int, std::allocator<int> > const&, long)+0xb0>
+    261c:	52800000 	mov	w0, #0x0                   	// #0
+    2620:	17ffffed 	b	25d4 <Ramulator::DRAMNode::check_timing(int, std::vector<int, std::allocator<int> > const&, long)+0x94>
+
+
+0000000000005bc0 <Ramulator::DRAMDevice::check_timing(int, std::vector<int, std::allocator<int> > const&, long)>:
+    5bc0:	f9400800 	ldr	x0, [x0, #16]
+    5bc4:	17fff1a3 	b	2250 <Ramulator::DRAMNode::check_timing(int, std::vector<int, std::allocator<int> > const&, long)@plt>
+    5bc8:	d503201f 	nop
+    5bcc:	d503201f 	nop
+

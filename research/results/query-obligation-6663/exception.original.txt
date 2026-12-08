@@ -1,0 +1,6 @@
+public_identity_equal 1
+command 0
+eligible 1
+effect exception
+exception query exception
+effects 1 arrival 1 cookie 0

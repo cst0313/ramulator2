@@ -1,0 +1,76 @@
+ local analysis of bool Ramulator::DRAMNode::check_timing(int, const Ramulator::AddrVec_t&, Ramulator::Clk_t)/1785
+   scanning: _1 = (long unsigned int) command_17(D);
+  scanning: _27 = MEM[(struct vector *)this_16 + 56B].D.133437._M_impl.D.132780._M_start;
+    Indirect ref read is not const
+  scanning: _26 = _1 * 8;
+  scanning: _28 = _27 + _26;
+  scanning: _2 = *_28;
+    Indirect ref read is not const
+  scanning: if (_2 != -1)
+  scanning: if (_2 > clk_21(D))
+  scanning: _5 = this_16->m_level;
+    Indirect ref read is not const
+  scanning: _6 = _5 + 1;
+  scanning: _7 = (long unsigned int) _6;
+  scanning: _31 = MEM[(const struct vector *)addr_vec_23(D)].D.120016._M_impl.D.119359._M_start;
+    Indirect ref read is not const
+  scanning: _32 = _7 * 4;
+  scanning: _33 = _31 + _32;
+  scanning: child_id_25 = *_33;
+    Indirect ref read is not const
+  scanning: _24 = MEM[(const struct unique_ptr * const &)this_16 + 8];
+    Indirect ref read is not const
+  scanning: _20 = MEM[(const struct unique_ptr * const &)this_16 + 16];
+    Indirect ref read is not const
+  scanning: if (_20 == _24)
+  scanning: if (child_id_25 == -1)
+  scanning: if (timing_ok_9 != 0)
+  scanning: _34 = MEM[(struct DRAMNode * const &)SR.738_3];
+    Indirect ref read is not const
+  scanning: _30 = Ramulator::DRAMNode::check_timing (_34, command_17(D), addr_vec_23(D), clk_21(D));
+  scanning: if (_30 != 0)
+  scanning: _35 = SR.738_3 + 8;
+  scanning: if (SR.738_3 != _20)
+  scanning: _8 = (long unsigned int) child_id_25;
+  scanning: _37 = _8 * 8;
+  scanning: _38 = _24 + _37;
+  scanning: _36 = MEM[(struct DRAMNode * const &)_38];
+    Indirect ref read is not const
+  scanning: return _10;
+;; 3 loops found
+;;
+;; Loop 0
+;;  header 0, latch 1
+;;  depth 0, outer -1
+;;  nodes: 0 1 2 3 4 5 6 15 7 8 9 10 11 12 13 14
+;;
+;; Loop 1
+;;  header 11, latch 10
+;;  depth 1, outer 0
+;;  nodes: 11 10 8 9 7
+;;
+;; Loop 2
+;;  header 3, latch 13
+;;  depth 1, outer 0
+;;  nodes: 3 13 6 5 4
+;; 2 succs { 3 }
+;; 3 succs { 4 5 }
+;; 4 succs { 14 5 }
+;; 5 succs { 14 6 }
+;; 6 succs { 15 13 }
+;; 15 succs { 11 }
+;; 7 succs { 8 9 }
+;; 8 succs { 10 9 }
+;; 9 succs { 10 }
+;; 10 succs { 11 }
+;; 11 succs { 7 12 }
+;; 12 succs { 14 }
+;; 13 succs { 3 }
+;; 14 succs { 1 }
+Assume loop 1 to be finite: it has an exit and -ffinite-loops is on.
+Assume loop 2 to be finite: it has an exit and -ffinite-loops is on.
+Function is locally pure.
+
+
+Function found to be looping pure: bool Ramulator::DRAMNode::check_timing(int, const Ramulator::AddrVec_t&, Ramulator::Clk_t)/1785
+Declaration updated to be looping pure: bool Ramulator::DRAMNode::check_timing(int, const Ramulator::AddrVec_t&, Ramulator::Clk_t)/1785
