@@ -14,7 +14,18 @@ cycle skipping alone does not address that workload; manually maintained timing
 notifications make extensions fragile. These experiments instead remove work
 inside a normal scheduling invocation.
 
-## Latest: DDR5 and HBM Arm result
+## Latest: published results, Lean rules and research plan
+
+GitHub write access was restored on 8 December 2026. See the
+[publication record](notes/github-publication.md) for remote/local commit mapping
+and the correction to older blocked-upload instructions. Start the next cycle
+with the [publication strategy](notes/publication-strategy.md),
+[simulator walkthrough](notes/lean-and-roadmap.md) and
+[bounded research handoff](notes/codex-next-cycle.md). The handoff's initial
+publish-existing-results step is now complete; do not push the old local hashes
+over the published branches.
+
+## Verified DDR5 and HBM Arm result
 
 Job6661 passed all semantic gates and completed300 timings. The combination wins
 all five pairs in every tested case on both native simulation and corrected
@@ -31,8 +42,8 @@ preparation-only paragraphs below are superseded by this result.
   measurements, semantic evidence and the process-timer limitation.
 - [DDR5 and HBM experiment](experiments/pgx_standards/README.txt): exact presets,
   controller choices, gates, metrics and launch commands.
-- [Current validation status](experiments/pgx_standards/STATUS.md): 72 local native
-  semantic invocations and 162 targeted checks; no DDR5/HBM Arm result yet.
+- [Current validation status](experiments/pgx_standards/STATUS.md): 72 native
+  semantic invocations, 162 targeted checks and completed job6661 Arm results.
 - [Decision history](notes/decisions.md): retained, negative and parked directions.
 - [Raw DDR4 timing samples](results/pgx-6660/samples.json) and
   [paired summary](results/pgx-6660/summary.json).
@@ -45,10 +56,11 @@ better of the two individual shortcuts. All five paired rounds win in all four
 cases. This is native elapsed time including frontend/controller/drain, not a
 reduced-model operation count. It excludes initialization and finalization.
 
-The next experiment ports the same mechanism to DDR5, HBM3 and HBM4. Each uses
-its own standard-specific functions and controller. HBM34's row/column buses,
-clock edges and pairing filters remain in use. Local correctness gates passed;
-only a returned cluster archive can establish Arm performance on those standards.
+The same manual mechanism has now been tested on DDR5, HBM3 and HBM4 in
+job6661. Each uses its own standard-specific functions and controller. HBM34's
+row/column buses, clock edges and pairing filters remain in use. The returned
+archive establishes scoped native simulation and process gains; automatic
+generation and the C++/IR correctness bridge remain research questions.
 
 ## Run the prepared standards experiment on the existing cluster setup
 
