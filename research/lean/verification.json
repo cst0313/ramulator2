@@ -1,0 +1,47 @@
+{
+  "lean": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "theorem_count": 16,
+  "axioms": {
+    "ready_dominates": [
+      "propext"
+    ],
+    "stable_tie": [
+      "propext"
+    ],
+    "representative_dominates": [
+      "propext"
+    ],
+    "step_eq": [
+      "propext"
+    ],
+    "scan_eq": [
+      "propext"
+    ],
+    "eligible_scan_eq": [
+      "propext"
+    ],
+    "omit_if_effect_free": [
+      "propext"
+    ],
+    "counter_effect_breaks_omission": [
+      "propext"
+    ],
+    "exception_breaks_omission": [
+      "propext"
+    ],
+    "swapped_tie_changes_winner": [],
+    "unequal_readiness_breaks_representative": [],
+    "arrival_mutation_breaks_guard": [],
+    "lookup_forwarding": [],
+    "old_state_is_not_live_state": [],
+    "max_deadline": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "shared_prefix": []
+  },
+  "source_sha256": "ba6d56f247e3c26ff3fe9ae5800681f0359e96730327983d1ddda03ba0013eaf",
+  "exit_code": 0,
+  "scope": "Abstract rules; C++ refinement not proved"
+}
