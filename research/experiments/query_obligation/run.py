@@ -50,7 +50,7 @@ for source in sources:
     run([*flags, '-fdump-tree-optimized', '-fdump-ipa-pure-const',
          '-fdump-ipa-cgraph', '-c', path, '-o', path.stem + '.o'], path.stem + '.build.log')
 (output / 'sources.json').write_text(json.dumps(manifest, indent=2))
-symbols = run(['nm', '--defined-only', 'node.o'], 'node-symbols.txt')
+symbols = run(['nm', '-g', '--defined-only', 'node.o'], 'node-symbols.txt')
 symbol_matches = re.findall(r'\b(_ZN9Ramulator8DRAMNode12check_timing\S+)', symbols)
 if len(symbol_matches) != 1:
     raise RuntimeError('Expected one compiler-emitted node query symbol')
@@ -91,7 +91,7 @@ for mode in ['stock', 'counter', 'exception', 'arrival', 'opaque', 'interpositio
 (output / 'decision.json').write_text(json.dumps({
     'status': 'REFUSE', 'generated_candidate': False,
     'stock_positive_semantic_control': True, 'stock_positive_certificate': False,
-    'binding': 'GLOBAL DEFAULT query definitions and recursive symbol calls',
+    'binding': 'Public query definitions require transitive runtime binding evidence',
     'remaining': ['runtime binding of the complete chain', 'valid live memory and indices',
                   'well-founded recursive topology', 'scheduler-to-Lean translation'],
     'performance_gate': 'NOT ENTERED',
