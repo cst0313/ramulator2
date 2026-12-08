@@ -14,6 +14,15 @@ cycle skipping alone does not address that workload; manually maintained timing
 notifications make extensions fragile. These experiments instead remove work
 inside a normal scheduling invocation.
 
+## Latest: DDR5 and HBM Arm result
+
+Job6661 passed all semantic gates and completed300 timings. The combination wins
+all five pairs in every tested case on both native simulation and corrected
+whole-process time. All three standards pass the fixed dense gate; see the
+[verified cross-standard result](notes/pgx-standards-result.md) for full tables,
+validation limits and the callback count+digest wording correction. The earlier
+preparation-only paragraphs below are superseded by this result.
+
 ## Start here
 
 - [Mechanism and boundaries](notes/mechanism.md): what is reused, what is skipped,

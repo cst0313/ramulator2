@@ -34,7 +34,9 @@ five rounds are not a broad significance or workload-distribution claim.
 ## Semantic evidence
 
 All 15 semantic invocations completed. Eleven non-reference audits match fresh
-reference command/address/clock traces and callback bytes. Both combined audit
+reference command/address/clock traces and callback count+digest files.
+Correction (job6661 review): these callback files are not full event streams;
+matching64-bit digests are a compact check, not collision-free equality proof. Both combined audit
 and timing builds were checked on all four cases; each individual shortcut and
 hand-region arm additionally has a q32 audit. All54 targeted scheduler comparisons
 passed. All115 invocations' normalized stats and loaded-library paths match their

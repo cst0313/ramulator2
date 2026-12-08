@@ -1,3 +1,5 @@
+> Later 8 December correction: Jeffrey pushed the research branch successfully, and its harness was read back from GitHub. The integration permission failure below is historical; it did not prevent the user from publishing. New job6661 result notes are committed separately and their publication is pending.
+
 # Git checkpoint — 8 December 2026
 
 The publishable snapshot is committed on `research/pgx-ddr5-hbm-public`.

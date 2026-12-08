@@ -1,3 +1,5 @@
+> Later 8 December update: user-run Arm job6661 completed and passed the dense gate for DDR5/HBM3/HBM4 on both metrics. See [verified results](../../notes/pgx-standards-result.md). The preparation-only status below is historical. Callback comparisons below mean observation count+64-bit digest equality; command traces are full byte comparisons.
+
 # DDR5 and HBM preparation checkpoint
 
 8 December 2026, Europe/Zurich. Local research branch `research/pgx-ddr5-hbm`,
