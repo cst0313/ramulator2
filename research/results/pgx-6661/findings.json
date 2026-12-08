@@ -1,0 +1,128 @@
+{
+  "archive_sha256": "eff08fdbb8251624051ce8f5f8dff58a0b02ea35e9ad11fdb8539910b9a65c74",
+  "baseline_hash_matches_job6660": true,
+  "semantic_invocations": 72,
+  "full_command_trace_comparisons": 60,
+  "callback_count_and_digest_comparisons": 60,
+  "targeted_vector_comparisons": 162,
+  "stats_and_library_mapping_records": 372,
+  "timed_samples": 300,
+  "paired_order_verified": true,
+  "exact_summary_recomputed": true,
+  "dense_gates": {
+    "DDR5": {
+      "simulation_seconds": true,
+      "process_seconds": true
+    },
+    "HBM3": {
+      "simulation_seconds": true,
+      "process_seconds": true
+    },
+    "HBM4": {
+      "simulation_seconds": true,
+      "process_seconds": true
+    }
+  },
+  "coverage": {
+    "DDR5.read128": {
+      "preq": 33602229,
+      "forward": 33602229,
+      "skipped": 2357292
+    },
+    "DDR5.mixed512": {
+      "preq": 98716439,
+      "forward": 98716439,
+      "skipped": 11857136
+    },
+    "DDR5.mixed32": {
+      "preq": 10123578,
+      "forward": 10123578,
+      "skipped": 867388
+    },
+    "DDR5.h264128": {
+      "preq": 33400529,
+      "forward": 33400529,
+      "skipped": 2906700
+    },
+    "HBM3.read128": {
+      "preq": 37514931,
+      "forward": 37514931,
+      "skipped": 4104337
+    },
+    "HBM3.mixed512": {
+      "preq": 100388745,
+      "forward": 100388745,
+      "skipped": 12750523
+    },
+    "HBM3.mixed32": {
+      "preq": 8776021,
+      "forward": 8776021,
+      "skipped": 809103
+    },
+    "HBM3.h264128": {
+      "preq": 16306819,
+      "forward": 16306819,
+      "skipped": 2080463
+    },
+    "HBM4.read128": {
+      "preq": 48848871,
+      "forward": 48848871,
+      "skipped": 4183164
+    },
+    "HBM4.mixed512": {
+      "preq": 131324659,
+      "forward": 131324659,
+      "skipped": 13310215
+    },
+    "HBM4.mixed32": {
+      "preq": 11251394,
+      "forward": 11251394,
+      "skipped": 795875
+    },
+    "HBM4.h264128": {
+      "preq": 19583789,
+      "forward": 19583789,
+      "skipped": 1990598
+    }
+  },
+  "baseline_command_counts": {
+    "DDR5.read128": 95978,
+    "DDR5.mixed512": 96034,
+    "DDR5.mixed32": 96169,
+    "DDR5.h264128": 35828,
+    "HBM3.read128": 95603,
+    "HBM3.mixed512": 91909,
+    "HBM3.mixed32": 96181,
+    "HBM3.h264128": 41372,
+    "HBM4.read128": 95593,
+    "HBM4.mixed512": 91945,
+    "HBM4.mixed32": 96226,
+    "HBM4.h264128": 41188
+  },
+  "baseline_binary_sha256": "2afce63dd189b215b5dc1cb53909a0a8e8dd7e5559c16f65ad319f21cbcd5ae1",
+  "harness_sha256": {
+    "harness/common.py": "2bf2623a13575e23659e9e9369158ca5a26860a8ee8610e5e5033bda41958664",
+    "harness/one.py": "a3e429e7c39c690f4b5a9e6cd600e74f0f2e0d55c968fc4313f74d86c27fb490",
+    "harness/run.py": "6c073cb6aa9aabc4a23c44dcba8ca2cc87944108f13b5799bb61e1310ffc995e",
+    "harness/build.py": "07c805d338d88bb60cef902d7c69a6c9ea2ed82a1d36f29f59e97e5a5d7e223c",
+    "harness/job.sbatch": "deb134081c1f8f26f1ac56baca6b0ae542fae99de682d8f8b5add51e6b69a022",
+    "harness/collect.py": "774545926c6d3bd984e789179f4a085dd01966c1bb61747ab315759856537b5f",
+    "harness/expected-inputs.json": "3d542fef2cc927541fa42bd73b29b82ee177dca7adc07f4e34f61f17ba98e559",
+    "harness/README.txt": "b3726defd0bac58d799e905bbef400fc6ca84416e60b1c3b603faa47fd8575db"
+  },
+  "machine": "aarch64",
+  "pinned_cpu": 1,
+  "process_minus_simulation_seconds": {
+    "min": 0.053517420310527086,
+    "median": 0.05425374675542116,
+    "max": 0.055107626132667065
+  },
+  "all_forward_beats_dominance": false,
+  "limitations": [
+    "One host/allocation, five paired rounds, finite traces/presets.",
+    "Callback equality is a count+64-bit-digest check, not full callback-stream proof.",
+    "Shared libraries were omitted by collector; hash records checked, binary bytes cannot be rehashed here.",
+    "HBM3/HBM4 share HBM34 controller; this does not certify every maintenance/pairing configuration.",
+    "Simulation.run excludes initialization/finalization; process metric includes them and watchdog setup."
+  ]
+}

@@ -1,0 +1,2702 @@
+[
+  {
+    "standard": "DDR5",
+    "mode": "baseline",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 1.2816849532537162,
+    "process_seconds": 1.3358171400614083
+  },
+  {
+    "standard": "DDR5",
+    "mode": "hand",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 1.1671256460249424,
+    "process_seconds": 1.2208079933188856
+  },
+  {
+    "standard": "DDR5",
+    "mode": "forward",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 1.0854707988910377,
+    "process_seconds": 1.139083563350141
+  },
+  {
+    "standard": "DDR5",
+    "mode": "dominance",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 1.1458269278518856,
+    "process_seconds": 1.2002182980068028
+  },
+  {
+    "standard": "DDR5",
+    "mode": "combined",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 1.047813578043133,
+    "process_seconds": 1.1017338605597615
+  },
+  {
+    "standard": "DDR5",
+    "mode": "hand",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 1.1711791437119246,
+    "process_seconds": 1.2252704668790102
+  },
+  {
+    "standard": "DDR5",
+    "mode": "forward",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 1.3996063200756907,
+    "process_seconds": 1.45343537023291
+  },
+  {
+    "standard": "DDR5",
+    "mode": "dominance",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 1.1310532549396157,
+    "process_seconds": 1.1849751700647175
+  },
+  {
+    "standard": "DDR5",
+    "mode": "combined",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 1.037638345733285,
+    "process_seconds": 1.091418294236064
+  },
+  {
+    "standard": "DDR5",
+    "mode": "baseline",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 1.2850246280431747,
+    "process_seconds": 1.3387129590846598
+  },
+  {
+    "standard": "DDR5",
+    "mode": "forward",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 1.0848000170663,
+    "process_seconds": 1.1386379948817194
+  },
+  {
+    "standard": "DDR5",
+    "mode": "dominance",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 1.1329769319854677,
+    "process_seconds": 1.1870458233170211
+  },
+  {
+    "standard": "DDR5",
+    "mode": "combined",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 1.0414035087451339,
+    "process_seconds": 1.0953522883355618
+  },
+  {
+    "standard": "DDR5",
+    "mode": "baseline",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 1.285352611914277,
+    "process_seconds": 1.339373102877289
+  },
+  {
+    "standard": "DDR5",
+    "mode": "hand",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 1.1720961509272456,
+    "process_seconds": 1.2262673936784267
+  },
+  {
+    "standard": "DDR5",
+    "mode": "dominance",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 1.4389826897531748,
+    "process_seconds": 1.492841532919556
+  },
+  {
+    "standard": "DDR5",
+    "mode": "combined",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 1.0437849131412804,
+    "process_seconds": 1.0974716120399535
+  },
+  {
+    "standard": "DDR5",
+    "mode": "baseline",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 1.279167405795306,
+    "process_seconds": 1.3331883768551052
+  },
+  {
+    "standard": "DDR5",
+    "mode": "hand",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 1.1717745349742472,
+    "process_seconds": 1.2258304180577397
+  },
+  {
+    "standard": "DDR5",
+    "mode": "forward",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 1.0850841761566699,
+    "process_seconds": 1.1389117711223662
+  },
+  {
+    "standard": "DDR5",
+    "mode": "combined",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 1.0464489567093551,
+    "process_seconds": 1.1000454481691122
+  },
+  {
+    "standard": "DDR5",
+    "mode": "baseline",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 1.282304824795574,
+    "process_seconds": 1.3364575882442296
+  },
+  {
+    "standard": "DDR5",
+    "mode": "hand",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 1.170429321937263,
+    "process_seconds": 1.2246316680684686
+  },
+  {
+    "standard": "DDR5",
+    "mode": "forward",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 1.08768762787804,
+    "process_seconds": 1.141687447205186
+  },
+  {
+    "standard": "DDR5",
+    "mode": "dominance",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 1.1327621643431485,
+    "process_seconds": 1.1865929919295013
+  },
+  {
+    "standard": "DDR5",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r0",
+    "simulation_seconds": 4.0940723568201065,
+    "process_seconds": 4.148596094921231
+  },
+  {
+    "standard": "DDR5",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r0",
+    "simulation_seconds": 3.796787851024419,
+    "process_seconds": 3.8513044361025095
+  },
+  {
+    "standard": "DDR5",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r0",
+    "simulation_seconds": 3.5538838179782033,
+    "process_seconds": 3.608438211027533
+  },
+  {
+    "standard": "DDR5",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r0",
+    "simulation_seconds": 3.616504070814699,
+    "process_seconds": 3.6712348638102412
+  },
+  {
+    "standard": "DDR5",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r0",
+    "simulation_seconds": 3.3554054433479905,
+    "process_seconds": 3.4099896452389657
+  },
+  {
+    "standard": "DDR5",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r1",
+    "simulation_seconds": 3.794543982949108,
+    "process_seconds": 3.849353287834674
+  },
+  {
+    "standard": "DDR5",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r1",
+    "simulation_seconds": 3.5481456192210317,
+    "process_seconds": 3.602885628119111
+  },
+  {
+    "standard": "DDR5",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r1",
+    "simulation_seconds": 3.6765832249075174,
+    "process_seconds": 3.7312582582235336
+  },
+  {
+    "standard": "DDR5",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r1",
+    "simulation_seconds": 3.3565886737778783,
+    "process_seconds": 3.4112584269605577
+  },
+  {
+    "standard": "DDR5",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r1",
+    "simulation_seconds": 4.09245855268091,
+    "process_seconds": 4.147214769851416
+  },
+  {
+    "standard": "DDR5",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r2",
+    "simulation_seconds": 3.5560418469831347,
+    "process_seconds": 3.610556016676128
+  },
+  {
+    "standard": "DDR5",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r2",
+    "simulation_seconds": 3.6156857847236097,
+    "process_seconds": 3.6700206282548606
+  },
+  {
+    "standard": "DDR5",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r2",
+    "simulation_seconds": 3.3559972029179335,
+    "process_seconds": 3.4105540779419243
+  },
+  {
+    "standard": "DDR5",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r2",
+    "simulation_seconds": 4.088962286710739,
+    "process_seconds": 4.1437602010555565
+  },
+  {
+    "standard": "DDR5",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r2",
+    "simulation_seconds": 3.7971943952143192,
+    "process_seconds": 3.8517421018332243
+  },
+  {
+    "standard": "DDR5",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r3",
+    "simulation_seconds": 3.612364270724356,
+    "process_seconds": 3.667070777155459
+  },
+  {
+    "standard": "DDR5",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r3",
+    "simulation_seconds": 3.3799565420486033,
+    "process_seconds": 3.4347451757639647
+  },
+  {
+    "standard": "DDR5",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r3",
+    "simulation_seconds": 4.091592540033162,
+    "process_seconds": 4.146378661040217
+  },
+  {
+    "standard": "DDR5",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r3",
+    "simulation_seconds": 3.802616692148149,
+    "process_seconds": 3.8570965412072837
+  },
+  {
+    "standard": "DDR5",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r3",
+    "simulation_seconds": 3.5556329051032662,
+    "process_seconds": 3.6105666579678655
+  },
+  {
+    "standard": "DDR5",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r4",
+    "simulation_seconds": 3.383824441116303,
+    "process_seconds": 3.438416530843824
+  },
+  {
+    "standard": "DDR5",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r4",
+    "simulation_seconds": 4.089244592003524,
+    "process_seconds": 4.143561257980764
+  },
+  {
+    "standard": "DDR5",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r4",
+    "simulation_seconds": 3.8003589040599763,
+    "process_seconds": 3.854842114262283
+  },
+  {
+    "standard": "DDR5",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r4",
+    "simulation_seconds": 3.547965334262699,
+    "process_seconds": 3.602707551792264
+  },
+  {
+    "standard": "DDR5",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r4",
+    "simulation_seconds": 3.616169897839427,
+    "process_seconds": 3.670618581119925
+  },
+  {
+    "standard": "DDR5",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r0",
+    "simulation_seconds": 0.4425198142416775,
+    "process_seconds": 0.4969023051671684
+  },
+  {
+    "standard": "DDR5",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r0",
+    "simulation_seconds": 0.4093390186317265,
+    "process_seconds": 0.46344000520184636
+  },
+  {
+    "standard": "DDR5",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r0",
+    "simulation_seconds": 0.3877941397950053,
+    "process_seconds": 0.4413115601055324
+  },
+  {
+    "standard": "DDR5",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r0",
+    "simulation_seconds": 0.40457131434231997,
+    "process_seconds": 0.4585497407242656
+  },
+  {
+    "standard": "DDR5",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r0",
+    "simulation_seconds": 0.3761061108671129,
+    "process_seconds": 0.42992047499865294
+  },
+  {
+    "standard": "DDR5",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r1",
+    "simulation_seconds": 0.41269723791629076,
+    "process_seconds": 0.4667219677940011
+  },
+  {
+    "standard": "DDR5",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r1",
+    "simulation_seconds": 0.3897207612171769,
+    "process_seconds": 0.4437138116918504
+  },
+  {
+    "standard": "DDR5",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r1",
+    "simulation_seconds": 0.39817649219185114,
+    "process_seconds": 0.4521523108705878
+  },
+  {
+    "standard": "DDR5",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r1",
+    "simulation_seconds": 0.3835257161408663,
+    "process_seconds": 0.4374634549021721
+  },
+  {
+    "standard": "DDR5",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r1",
+    "simulation_seconds": 0.44365352392196655,
+    "process_seconds": 0.49735571071505547
+  },
+  {
+    "standard": "DDR5",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r2",
+    "simulation_seconds": 0.38844249211251736,
+    "process_seconds": 0.44239973509684205
+  },
+  {
+    "standard": "DDR5",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r2",
+    "simulation_seconds": 0.4059885120950639,
+    "process_seconds": 0.4601547298952937
+  },
+  {
+    "standard": "DDR5",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r2",
+    "simulation_seconds": 0.3753972155973315,
+    "process_seconds": 0.4293156270869076
+  },
+  {
+    "standard": "DDR5",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r2",
+    "simulation_seconds": 0.4445126107893884,
+    "process_seconds": 0.49823574302718043
+  },
+  {
+    "standard": "DDR5",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r2",
+    "simulation_seconds": 0.41050365613773465,
+    "process_seconds": 0.46420397190377116
+  },
+  {
+    "standard": "DDR5",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r3",
+    "simulation_seconds": 0.4057702091522515,
+    "process_seconds": 0.4597158837132156
+  },
+  {
+    "standard": "DDR5",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r3",
+    "simulation_seconds": 0.3760334551334381,
+    "process_seconds": 0.4297283152118325
+  },
+  {
+    "standard": "DDR5",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r3",
+    "simulation_seconds": 0.44140363996848464,
+    "process_seconds": 0.4952368992380798
+  },
+  {
+    "standard": "DDR5",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r3",
+    "simulation_seconds": 0.40865887608379126,
+    "process_seconds": 0.46254845382645726
+  },
+  {
+    "standard": "DDR5",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r3",
+    "simulation_seconds": 0.38821212388575077,
+    "process_seconds": 0.44204288674518466
+  },
+  {
+    "standard": "DDR5",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r4",
+    "simulation_seconds": 0.3782875002361834,
+    "process_seconds": 0.43265648605301976
+  },
+  {
+    "standard": "DDR5",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r4",
+    "simulation_seconds": 0.43881706800311804,
+    "process_seconds": 0.4928011749871075
+  },
+  {
+    "standard": "DDR5",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r4",
+    "simulation_seconds": 0.4084063321352005,
+    "process_seconds": 0.46233855094760656
+  },
+  {
+    "standard": "DDR5",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r4",
+    "simulation_seconds": 0.3896056259982288,
+    "process_seconds": 0.4436438446864486
+  },
+  {
+    "standard": "DDR5",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r4",
+    "simulation_seconds": 0.407003550324589,
+    "process_seconds": 0.4611831596121192
+  },
+  {
+    "standard": "DDR5",
+    "mode": "baseline",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 1.0859032636508346,
+    "process_seconds": 1.1399773387238383
+  },
+  {
+    "standard": "DDR5",
+    "mode": "hand",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 0.9624019707553089,
+    "process_seconds": 1.016251356806606
+  },
+  {
+    "standard": "DDR5",
+    "mode": "forward",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 0.915769100189209,
+    "process_seconds": 0.9698034627363086
+  },
+  {
+    "standard": "DDR5",
+    "mode": "dominance",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 0.940748292952776,
+    "process_seconds": 0.994516383856535
+  },
+  {
+    "standard": "DDR5",
+    "mode": "combined",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 0.8955743652768433,
+    "process_seconds": 0.9493641038425267
+  },
+  {
+    "standard": "DDR5",
+    "mode": "hand",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 0.9623341471888125,
+    "process_seconds": 1.0165982050821185
+  },
+  {
+    "standard": "DDR5",
+    "mode": "forward",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 0.9158083158545196,
+    "process_seconds": 0.9698769026435912
+  },
+  {
+    "standard": "DDR5",
+    "mode": "dominance",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 0.9496265193447471,
+    "process_seconds": 1.0032866741530597
+  },
+  {
+    "standard": "DDR5",
+    "mode": "combined",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 0.891403554007411,
+    "process_seconds": 0.9450560780242085
+  },
+  {
+    "standard": "DDR5",
+    "mode": "baseline",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 1.0864664306864142,
+    "process_seconds": 1.1404784261249006
+  },
+  {
+    "standard": "DDR5",
+    "mode": "forward",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 0.9206570931710303,
+    "process_seconds": 0.9750654390081763
+  },
+  {
+    "standard": "DDR5",
+    "mode": "dominance",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 0.9484399450011551,
+    "process_seconds": 1.002722387202084
+  },
+  {
+    "standard": "DDR5",
+    "mode": "combined",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 0.8922753459773958,
+    "process_seconds": 0.9462480931542814
+  },
+  {
+    "standard": "DDR5",
+    "mode": "baseline",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 1.0859419675543904,
+    "process_seconds": 1.139982411172241
+  },
+  {
+    "standard": "DDR5",
+    "mode": "hand",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 0.9646956799551845,
+    "process_seconds": 1.0183449229225516
+  },
+  {
+    "standard": "DDR5",
+    "mode": "dominance",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 0.9488566159270704,
+    "process_seconds": 1.002944451291114
+  },
+  {
+    "standard": "DDR5",
+    "mode": "combined",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 0.892508193384856,
+    "process_seconds": 0.9466958683915436
+  },
+  {
+    "standard": "DDR5",
+    "mode": "baseline",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 1.0858999360352755,
+    "process_seconds": 1.1399687468074262
+  },
+  {
+    "standard": "DDR5",
+    "mode": "hand",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 0.9613406923599541,
+    "process_seconds": 1.0151353110559285
+  },
+  {
+    "standard": "DDR5",
+    "mode": "forward",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 0.9189904551021755,
+    "process_seconds": 0.9730040016584098
+  },
+  {
+    "standard": "DDR5",
+    "mode": "combined",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 0.8970112260431051,
+    "process_seconds": 0.9510302930139005
+  },
+  {
+    "standard": "DDR5",
+    "mode": "baseline",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 1.0859883520752192,
+    "process_seconds": 1.1404208899475634
+  },
+  {
+    "standard": "DDR5",
+    "mode": "hand",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 0.9616045481525362,
+    "process_seconds": 1.0152284791693091
+  },
+  {
+    "standard": "DDR5",
+    "mode": "forward",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 0.9159993887878954,
+    "process_seconds": 0.9699626150541008
+  },
+  {
+    "standard": "DDR5",
+    "mode": "dominance",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 0.9532514568418264,
+    "process_seconds": 1.0077315950766206
+  },
+  {
+    "standard": "HBM3",
+    "mode": "baseline",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 1.2966449158266187,
+    "process_seconds": 1.3509547016583383
+  },
+  {
+    "standard": "HBM3",
+    "mode": "hand",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 1.1959060030058026,
+    "process_seconds": 1.2495907507836819
+  },
+  {
+    "standard": "HBM3",
+    "mode": "forward",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 1.0505153518170118,
+    "process_seconds": 1.104659650940448
+  },
+  {
+    "standard": "HBM3",
+    "mode": "dominance",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 1.1297612749040127,
+    "process_seconds": 1.1841693171299994
+  },
+  {
+    "standard": "HBM3",
+    "mode": "combined",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 0.9791418653912842,
+    "process_seconds": 1.0331006436608732
+  },
+  {
+    "standard": "HBM3",
+    "mode": "hand",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 1.1983367670327425,
+    "process_seconds": 1.2525606011040509
+  },
+  {
+    "standard": "HBM3",
+    "mode": "forward",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 1.0483067641034722,
+    "process_seconds": 1.102854966185987
+  },
+  {
+    "standard": "HBM3",
+    "mode": "dominance",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 1.1435148543678224,
+    "process_seconds": 1.1978938239626586
+  },
+  {
+    "standard": "HBM3",
+    "mode": "combined",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 0.9786765691824257,
+    "process_seconds": 1.0326003725640476
+  },
+  {
+    "standard": "HBM3",
+    "mode": "baseline",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 1.297773266211152,
+    "process_seconds": 1.3518639649264514
+  },
+  {
+    "standard": "HBM3",
+    "mode": "forward",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 1.0504937521182,
+    "process_seconds": 1.104485155083239
+  },
+  {
+    "standard": "HBM3",
+    "mode": "dominance",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 1.1276698228903115,
+    "process_seconds": 1.1820790809579194
+  },
+  {
+    "standard": "HBM3",
+    "mode": "combined",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 1.0017686453647912,
+    "process_seconds": 1.0554454079829156
+  },
+  {
+    "standard": "HBM3",
+    "mode": "baseline",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 1.292325803078711,
+    "process_seconds": 1.3464368698187172
+  },
+  {
+    "standard": "HBM3",
+    "mode": "hand",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 1.1874508811160922,
+    "process_seconds": 1.2415022519417107
+  },
+  {
+    "standard": "HBM3",
+    "mode": "dominance",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 1.1295673078857362,
+    "process_seconds": 1.1835761829279363
+  },
+  {
+    "standard": "HBM3",
+    "mode": "combined",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 0.9800848229788244,
+    "process_seconds": 1.0340633457526565
+  },
+  {
+    "standard": "HBM3",
+    "mode": "baseline",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 1.293748744763434,
+    "process_seconds": 1.34809249965474
+  },
+  {
+    "standard": "HBM3",
+    "mode": "hand",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 1.1956092668697238,
+    "process_seconds": 1.2494451510719955
+  },
+  {
+    "standard": "HBM3",
+    "mode": "forward",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 1.0527076688595116,
+    "process_seconds": 1.1066863359883428
+  },
+  {
+    "standard": "HBM3",
+    "mode": "combined",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 0.9805620056577027,
+    "process_seconds": 1.0344179538078606
+  },
+  {
+    "standard": "HBM3",
+    "mode": "baseline",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 1.2940561040304601,
+    "process_seconds": 1.3480352507904172
+  },
+  {
+    "standard": "HBM3",
+    "mode": "hand",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 1.1943398928269744,
+    "process_seconds": 1.2482998720370233
+  },
+  {
+    "standard": "HBM3",
+    "mode": "forward",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 1.0505547118373215,
+    "process_seconds": 1.1043878109194338
+  },
+  {
+    "standard": "HBM3",
+    "mode": "dominance",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 1.1307266340591013,
+    "process_seconds": 1.1848425967618823
+  },
+  {
+    "standard": "HBM3",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r0",
+    "simulation_seconds": 3.7677810858003795,
+    "process_seconds": 3.8223857362754643
+  },
+  {
+    "standard": "HBM3",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r0",
+    "simulation_seconds": 3.457332214806229,
+    "process_seconds": 3.512439840938896
+  },
+  {
+    "standard": "HBM3",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r0",
+    "simulation_seconds": 3.105629633180797,
+    "process_seconds": 3.160118555650115
+  },
+  {
+    "standard": "HBM3",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r0",
+    "simulation_seconds": 3.2389239510521293,
+    "process_seconds": 3.2933701700530946
+  },
+  {
+    "standard": "HBM3",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r0",
+    "simulation_seconds": 2.8905857810750604,
+    "process_seconds": 2.9453698699362576
+  },
+  {
+    "standard": "HBM3",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r1",
+    "simulation_seconds": 3.454055564943701,
+    "process_seconds": 3.508696342818439
+  },
+  {
+    "standard": "HBM3",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r1",
+    "simulation_seconds": 3.1070981109514832,
+    "process_seconds": 3.161893018055707
+  },
+  {
+    "standard": "HBM3",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r1",
+    "simulation_seconds": 3.2967018601484597,
+    "process_seconds": 3.3510347828269005
+  },
+  {
+    "standard": "HBM3",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r1",
+    "simulation_seconds": 2.88956059794873,
+    "process_seconds": 2.9440905931405723
+  },
+  {
+    "standard": "HBM3",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r1",
+    "simulation_seconds": 3.7633011089637876,
+    "process_seconds": 3.8182218708097935
+  },
+  {
+    "standard": "HBM3",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r2",
+    "simulation_seconds": 3.1033154781907797,
+    "process_seconds": 3.1579298241995275
+  },
+  {
+    "standard": "HBM3",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r2",
+    "simulation_seconds": 3.2448354312218726,
+    "process_seconds": 3.2990884659811854
+  },
+  {
+    "standard": "HBM3",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r2",
+    "simulation_seconds": 2.8884394811466336,
+    "process_seconds": 2.9432485941797495
+  },
+  {
+    "standard": "HBM3",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r2",
+    "simulation_seconds": 3.7650136188603938,
+    "process_seconds": 3.8196623497642577
+  },
+  {
+    "standard": "HBM3",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r2",
+    "simulation_seconds": 3.457210057415068,
+    "process_seconds": 3.5119519219733775
+  },
+  {
+    "standard": "HBM3",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r3",
+    "simulation_seconds": 3.2380723538808525,
+    "process_seconds": 3.292437293101102
+  },
+  {
+    "standard": "HBM3",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r3",
+    "simulation_seconds": 2.88754137000069,
+    "process_seconds": 2.941962949000299
+  },
+  {
+    "standard": "HBM3",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r3",
+    "simulation_seconds": 3.7618693048134446,
+    "process_seconds": 3.816431794781238
+  },
+  {
+    "standard": "HBM3",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r3",
+    "simulation_seconds": 3.460484148003161,
+    "process_seconds": 3.5149718383327127
+  },
+  {
+    "standard": "HBM3",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r3",
+    "simulation_seconds": 3.1274448330514133,
+    "process_seconds": 3.182047066744417
+  },
+  {
+    "standard": "HBM3",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r4",
+    "simulation_seconds": 2.892368882894516,
+    "process_seconds": 2.947042716667056
+  },
+  {
+    "standard": "HBM3",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r4",
+    "simulation_seconds": 3.765474434942007,
+    "process_seconds": 3.820245884824544
+  },
+  {
+    "standard": "HBM3",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r4",
+    "simulation_seconds": 3.458685142919421,
+    "process_seconds": 3.51327355299145
+  },
+  {
+    "standard": "HBM3",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r4",
+    "simulation_seconds": 3.10936356568709,
+    "process_seconds": 3.163734504021704
+  },
+  {
+    "standard": "HBM3",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r4",
+    "simulation_seconds": 3.236848035827279,
+    "process_seconds": 3.291496926918626
+  },
+  {
+    "standard": "HBM3",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r0",
+    "simulation_seconds": 0.40543681709095836,
+    "process_seconds": 0.4596314518712461
+  },
+  {
+    "standard": "HBM3",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r0",
+    "simulation_seconds": 0.3838411867618561,
+    "process_seconds": 0.4382699327543378
+  },
+  {
+    "standard": "HBM3",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r0",
+    "simulation_seconds": 0.3500879118219018,
+    "process_seconds": 0.4043138427659869
+  },
+  {
+    "standard": "HBM3",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r0",
+    "simulation_seconds": 0.3699609530158341,
+    "process_seconds": 0.4238850916735828
+  },
+  {
+    "standard": "HBM3",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r0",
+    "simulation_seconds": 0.33451353712007403,
+    "process_seconds": 0.3884418196976185
+  },
+  {
+    "standard": "HBM3",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r1",
+    "simulation_seconds": 0.3846209943294525,
+    "process_seconds": 0.43901818757876754
+  },
+  {
+    "standard": "HBM3",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r1",
+    "simulation_seconds": 0.35195959033444524,
+    "process_seconds": 0.4061654079705477
+  },
+  {
+    "standard": "HBM3",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r1",
+    "simulation_seconds": 0.3700863290578127,
+    "process_seconds": 0.4242872833274305
+  },
+  {
+    "standard": "HBM3",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r1",
+    "simulation_seconds": 0.333919073920697,
+    "process_seconds": 0.3885186519473791
+  },
+  {
+    "standard": "HBM3",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r1",
+    "simulation_seconds": 0.40343037294223905,
+    "process_seconds": 0.45777292689308524
+  },
+  {
+    "standard": "HBM3",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r2",
+    "simulation_seconds": 0.3510153512470424,
+    "process_seconds": 0.40536568174138665
+  },
+  {
+    "standard": "HBM3",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r2",
+    "simulation_seconds": 0.36971620097756386,
+    "process_seconds": 0.4240231718868017
+  },
+  {
+    "standard": "HBM3",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r2",
+    "simulation_seconds": 0.33408187376335263,
+    "process_seconds": 0.38840903574600816
+  },
+  {
+    "standard": "HBM3",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r2",
+    "simulation_seconds": 0.40335152484476566,
+    "process_seconds": 0.4575095190666616
+  },
+  {
+    "standard": "HBM3",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r2",
+    "simulation_seconds": 0.38404541090130806,
+    "process_seconds": 0.43848227011039853
+  },
+  {
+    "standard": "HBM3",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r3",
+    "simulation_seconds": 0.3695046501234174,
+    "process_seconds": 0.4240221483632922
+  },
+  {
+    "standard": "HBM3",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r3",
+    "simulation_seconds": 0.3331020511686802,
+    "process_seconds": 0.3873059330508113
+  },
+  {
+    "standard": "HBM3",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r3",
+    "simulation_seconds": 0.4045293629169464,
+    "process_seconds": 0.45845679799094796
+  },
+  {
+    "standard": "HBM3",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r3",
+    "simulation_seconds": 0.38487030612304807,
+    "process_seconds": 0.4386654691770673
+  },
+  {
+    "standard": "HBM3",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r3",
+    "simulation_seconds": 0.3517874930985272,
+    "process_seconds": 0.40576439956203103
+  },
+  {
+    "standard": "HBM3",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r4",
+    "simulation_seconds": 0.33366128196939826,
+    "process_seconds": 0.387567853089422
+  },
+  {
+    "standard": "HBM3",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r4",
+    "simulation_seconds": 0.4039682596921921,
+    "process_seconds": 0.45827129390090704
+  },
+  {
+    "standard": "HBM3",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r4",
+    "simulation_seconds": 0.38520961813628674,
+    "process_seconds": 0.439581707585603
+  },
+  {
+    "standard": "HBM3",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r4",
+    "simulation_seconds": 0.35185514157637954,
+    "process_seconds": 0.40614083176478744
+  },
+  {
+    "standard": "HBM3",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r4",
+    "simulation_seconds": 0.36950932163745165,
+    "process_seconds": 0.42381651559844613
+  },
+  {
+    "standard": "HBM3",
+    "mode": "baseline",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 0.5665534599684179,
+    "process_seconds": 0.6208063336089253
+  },
+  {
+    "standard": "HBM3",
+    "mode": "hand",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 0.5177752333693206,
+    "process_seconds": 0.5717091960832477
+  },
+  {
+    "standard": "HBM3",
+    "mode": "forward",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 0.47042548283934593,
+    "process_seconds": 0.5241867266595364
+  },
+  {
+    "standard": "HBM3",
+    "mode": "dominance",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 0.49542830791324377,
+    "process_seconds": 0.5494387028738856
+  },
+  {
+    "standard": "HBM3",
+    "mode": "combined",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 0.45156178437173367,
+    "process_seconds": 0.5054791239090264
+  },
+  {
+    "standard": "HBM3",
+    "mode": "hand",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 0.5161676988936961,
+    "process_seconds": 0.5703241103328764
+  },
+  {
+    "standard": "HBM3",
+    "mode": "forward",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 0.4716285848990083,
+    "process_seconds": 0.5256185801699758
+  },
+  {
+    "standard": "HBM3",
+    "mode": "dominance",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 0.4949901159852743,
+    "process_seconds": 0.5494284778833389
+  },
+  {
+    "standard": "HBM3",
+    "mode": "combined",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 0.4517322317697108,
+    "process_seconds": 0.505954050924629
+  },
+  {
+    "standard": "HBM3",
+    "mode": "baseline",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 0.5688308323733509,
+    "process_seconds": 0.6229247953742743
+  },
+  {
+    "standard": "HBM3",
+    "mode": "forward",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 0.47004786785691977,
+    "process_seconds": 0.5241981032304466
+  },
+  {
+    "standard": "HBM3",
+    "mode": "dominance",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 0.4951538760215044,
+    "process_seconds": 0.5494450218975544
+  },
+  {
+    "standard": "HBM3",
+    "mode": "combined",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 0.4515876732766628,
+    "process_seconds": 0.5056605953723192
+  },
+  {
+    "standard": "HBM3",
+    "mode": "baseline",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 0.568237473256886,
+    "process_seconds": 0.622608092147857
+  },
+  {
+    "standard": "HBM3",
+    "mode": "hand",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 0.5152887557633221,
+    "process_seconds": 0.5694194226525724
+  },
+  {
+    "standard": "HBM3",
+    "mode": "dominance",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 0.49480288522318006,
+    "process_seconds": 0.5488515999168158
+  },
+  {
+    "standard": "HBM3",
+    "mode": "combined",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 0.450788218062371,
+    "process_seconds": 0.5051108198240399
+  },
+  {
+    "standard": "HBM3",
+    "mode": "baseline",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 0.5680667529813945,
+    "process_seconds": 0.6227212268859148
+  },
+  {
+    "standard": "HBM3",
+    "mode": "hand",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 0.5168874738737941,
+    "process_seconds": 0.5712375319562852
+  },
+  {
+    "standard": "HBM3",
+    "mode": "forward",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 0.47113221790641546,
+    "process_seconds": 0.5250765653327107
+  },
+  {
+    "standard": "HBM3",
+    "mode": "combined",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 0.4499770519323647,
+    "process_seconds": 0.5038594780489802
+  },
+  {
+    "standard": "HBM3",
+    "mode": "baseline",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 0.5662098443135619,
+    "process_seconds": 0.6202389751560986
+  },
+  {
+    "standard": "HBM3",
+    "mode": "hand",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 0.5171961290761828,
+    "process_seconds": 0.5712521076202393
+  },
+  {
+    "standard": "HBM3",
+    "mode": "forward",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 0.47198912873864174,
+    "process_seconds": 0.5260769319720566
+  },
+  {
+    "standard": "HBM3",
+    "mode": "dominance",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 0.49694854486733675,
+    "process_seconds": 0.5512752588838339
+  },
+  {
+    "standard": "HBM4",
+    "mode": "baseline",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 1.653242819942534,
+    "process_seconds": 1.70757841411978
+  },
+  {
+    "standard": "HBM4",
+    "mode": "hand",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 1.5129347518086433,
+    "process_seconds": 1.5668891482055187
+  },
+  {
+    "standard": "HBM4",
+    "mode": "forward",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 1.3341175150126219,
+    "process_seconds": 1.3884569332003593
+  },
+  {
+    "standard": "HBM4",
+    "mode": "dominance",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 1.4415310728363693,
+    "process_seconds": 1.4958488438278437
+  },
+  {
+    "standard": "HBM4",
+    "mode": "combined",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 1.2686873297207057,
+    "process_seconds": 1.3225186369381845
+  },
+  {
+    "standard": "HBM4",
+    "mode": "hand",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 1.5103045818395913,
+    "process_seconds": 1.5642650402151048
+  },
+  {
+    "standard": "HBM4",
+    "mode": "forward",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 1.3400738569907844,
+    "process_seconds": 1.3944189879111946
+  },
+  {
+    "standard": "HBM4",
+    "mode": "dominance",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 1.4502220349386334,
+    "process_seconds": 1.5043173423036933
+  },
+  {
+    "standard": "HBM4",
+    "mode": "combined",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 1.2663045809604228,
+    "process_seconds": 1.3205774081870914
+  },
+  {
+    "standard": "HBM4",
+    "mode": "baseline",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 1.6583120920695364,
+    "process_seconds": 1.7126785991713405
+  },
+  {
+    "standard": "HBM4",
+    "mode": "forward",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 1.335455416701734,
+    "process_seconds": 1.3897063387557864
+  },
+  {
+    "standard": "HBM4",
+    "mode": "dominance",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 1.4514337782748044,
+    "process_seconds": 1.505655212327838
+  },
+  {
+    "standard": "HBM4",
+    "mode": "combined",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 1.2635319302789867,
+    "process_seconds": 1.3175647086463869
+  },
+  {
+    "standard": "HBM4",
+    "mode": "baseline",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 1.6529569481499493,
+    "process_seconds": 1.7071710708551109
+  },
+  {
+    "standard": "HBM4",
+    "mode": "hand",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 1.5149651821702719,
+    "process_seconds": 1.5693894801661372
+  },
+  {
+    "standard": "HBM4",
+    "mode": "dominance",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 1.448465446010232,
+    "process_seconds": 1.502844160888344
+  },
+  {
+    "standard": "HBM4",
+    "mode": "combined",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 1.267354707699269,
+    "process_seconds": 1.3213504143059254
+  },
+  {
+    "standard": "HBM4",
+    "mode": "baseline",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 1.6547338250093162,
+    "process_seconds": 1.709215308073908
+  },
+  {
+    "standard": "HBM4",
+    "mode": "hand",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 1.5132178249768913,
+    "process_seconds": 1.5676068901084363
+  },
+  {
+    "standard": "HBM4",
+    "mode": "forward",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 1.336472183931619,
+    "process_seconds": 1.3909063846804202
+  },
+  {
+    "standard": "HBM4",
+    "mode": "combined",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 1.2654932392761111,
+    "process_seconds": 1.3196547380648553
+  },
+  {
+    "standard": "HBM4",
+    "mode": "baseline",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 1.653351011686027,
+    "process_seconds": 1.7077364632859826
+  },
+  {
+    "standard": "HBM4",
+    "mode": "hand",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 1.528175561223179,
+    "process_seconds": 1.5827751387842
+  },
+  {
+    "standard": "HBM4",
+    "mode": "forward",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 1.3380975238978863,
+    "process_seconds": 1.3921638233587146
+  },
+  {
+    "standard": "HBM4",
+    "mode": "dominance",
+    "traffic": "read",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 1.440446947235614,
+    "process_seconds": 1.4942454071715474
+  },
+  {
+    "standard": "HBM4",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r0",
+    "simulation_seconds": 4.805766494944692,
+    "process_seconds": 4.8606690489687026
+  },
+  {
+    "standard": "HBM4",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r0",
+    "simulation_seconds": 4.435448389966041,
+    "process_seconds": 4.490510479547083
+  },
+  {
+    "standard": "HBM4",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r0",
+    "simulation_seconds": 3.9646274521946907,
+    "process_seconds": 4.01930411811918
+  },
+  {
+    "standard": "HBM4",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r0",
+    "simulation_seconds": 4.176550846081227,
+    "process_seconds": 4.231633800081909
+  },
+  {
+    "standard": "HBM4",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r0",
+    "simulation_seconds": 3.7216920270584524,
+    "process_seconds": 3.776365571655333
+  },
+  {
+    "standard": "HBM4",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r1",
+    "simulation_seconds": 4.423853130079806,
+    "process_seconds": 4.478666563052684
+  },
+  {
+    "standard": "HBM4",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r1",
+    "simulation_seconds": 3.95011675497517,
+    "process_seconds": 4.004456398077309
+  },
+  {
+    "standard": "HBM4",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r1",
+    "simulation_seconds": 4.1734336679801345,
+    "process_seconds": 4.228157501667738
+  },
+  {
+    "standard": "HBM4",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r1",
+    "simulation_seconds": 3.725544006098062,
+    "process_seconds": 3.780171166639775
+  },
+  {
+    "standard": "HBM4",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r1",
+    "simulation_seconds": 4.797239294275641,
+    "process_seconds": 4.851878807879984
+  },
+  {
+    "standard": "HBM4",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r2",
+    "simulation_seconds": 3.9487916212528944,
+    "process_seconds": 4.003114943858236
+  },
+  {
+    "standard": "HBM4",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r2",
+    "simulation_seconds": 4.1858934089541435,
+    "process_seconds": 4.240678186062723
+  },
+  {
+    "standard": "HBM4",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r2",
+    "simulation_seconds": 3.7222946831025183,
+    "process_seconds": 3.776854868978262
+  },
+  {
+    "standard": "HBM4",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r2",
+    "simulation_seconds": 4.8093637228012085,
+    "process_seconds": 4.864171077031642
+  },
+  {
+    "standard": "HBM4",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r2",
+    "simulation_seconds": 4.4091713931411505,
+    "process_seconds": 4.463568027596921
+  },
+  {
+    "standard": "HBM4",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r3",
+    "simulation_seconds": 4.1779051180928946,
+    "process_seconds": 4.2324460400268435
+  },
+  {
+    "standard": "HBM4",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r3",
+    "simulation_seconds": 3.7149795750156045,
+    "process_seconds": 3.7696184809319675
+  },
+  {
+    "standard": "HBM4",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r3",
+    "simulation_seconds": 4.799153628293425,
+    "process_seconds": 4.854129029903561
+  },
+  {
+    "standard": "HBM4",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r3",
+    "simulation_seconds": 4.402230189181864,
+    "process_seconds": 4.45726125407964
+  },
+  {
+    "standard": "HBM4",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r3",
+    "simulation_seconds": 3.9437602711841464,
+    "process_seconds": 3.998567287810147
+  },
+  {
+    "standard": "HBM4",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r4",
+    "simulation_seconds": 3.7230423782020807,
+    "process_seconds": 3.7775276848115027
+  },
+  {
+    "standard": "HBM4",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r4",
+    "simulation_seconds": 4.803807044867426,
+    "process_seconds": 4.858541326131672
+  },
+  {
+    "standard": "HBM4",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r4",
+    "simulation_seconds": 4.409125777892768,
+    "process_seconds": 4.463759357109666
+  },
+  {
+    "standard": "HBM4",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r4",
+    "simulation_seconds": 3.9823917620815337,
+    "process_seconds": 4.036990060005337
+  },
+  {
+    "standard": "HBM4",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 512,
+    "tag": "r4",
+    "simulation_seconds": 4.192703254986554,
+    "process_seconds": 4.2477346560917795
+  },
+  {
+    "standard": "HBM4",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r0",
+    "simulation_seconds": 0.4948371248319745,
+    "process_seconds": 0.5493467347696424
+  },
+  {
+    "standard": "HBM4",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r0",
+    "simulation_seconds": 0.47009551618248224,
+    "process_seconds": 0.5243634139187634
+  },
+  {
+    "standard": "HBM4",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r0",
+    "simulation_seconds": 0.42577140871435404,
+    "process_seconds": 0.48014074796810746
+  },
+  {
+    "standard": "HBM4",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r0",
+    "simulation_seconds": 0.4531264379620552,
+    "process_seconds": 0.5072190407663584
+  },
+  {
+    "standard": "HBM4",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r0",
+    "simulation_seconds": 0.40852466924116015,
+    "process_seconds": 0.4625765518285334
+  },
+  {
+    "standard": "HBM4",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r1",
+    "simulation_seconds": 0.4664986408315599,
+    "process_seconds": 0.5209586196579039
+  },
+  {
+    "standard": "HBM4",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r1",
+    "simulation_seconds": 0.42630561674013734,
+    "process_seconds": 0.48042625235393643
+  },
+  {
+    "standard": "HBM4",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r1",
+    "simulation_seconds": 0.4521671449765563,
+    "process_seconds": 0.5065096179023385
+  },
+  {
+    "standard": "HBM4",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r1",
+    "simulation_seconds": 0.4077900620177388,
+    "process_seconds": 0.46211394388228655
+  },
+  {
+    "standard": "HBM4",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r1",
+    "simulation_seconds": 0.4931678478606045,
+    "process_seconds": 0.5474704983644187
+  },
+  {
+    "standard": "HBM4",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r2",
+    "simulation_seconds": 0.4241460207849741,
+    "process_seconds": 0.4781599030829966
+  },
+  {
+    "standard": "HBM4",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r2",
+    "simulation_seconds": 0.452549303881824,
+    "process_seconds": 0.5067405947484076
+  },
+  {
+    "standard": "HBM4",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r2",
+    "simulation_seconds": 0.40840638102963567,
+    "process_seconds": 0.4625799600034952
+  },
+  {
+    "standard": "HBM4",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r2",
+    "simulation_seconds": 0.49452744610607624,
+    "process_seconds": 0.5491429432295263
+  },
+  {
+    "standard": "HBM4",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r2",
+    "simulation_seconds": 0.467673871666193,
+    "process_seconds": 0.5218715299852192
+  },
+  {
+    "standard": "HBM4",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r3",
+    "simulation_seconds": 0.4528223588131368,
+    "process_seconds": 0.5069075850769877
+  },
+  {
+    "standard": "HBM4",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r3",
+    "simulation_seconds": 0.407776334322989,
+    "process_seconds": 0.4619136890396476
+  },
+  {
+    "standard": "HBM4",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r3",
+    "simulation_seconds": 0.49611339531838894,
+    "process_seconds": 0.550359389744699
+  },
+  {
+    "standard": "HBM4",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r3",
+    "simulation_seconds": 0.46863684616982937,
+    "process_seconds": 0.5229723290540278
+  },
+  {
+    "standard": "HBM4",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r3",
+    "simulation_seconds": 0.42543411487713456,
+    "process_seconds": 0.4795562857761979
+  },
+  {
+    "standard": "HBM4",
+    "mode": "combined",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r4",
+    "simulation_seconds": 0.40810702182352543,
+    "process_seconds": 0.46253402391448617
+  },
+  {
+    "standard": "HBM4",
+    "mode": "baseline",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r4",
+    "simulation_seconds": 0.49139713076874614,
+    "process_seconds": 0.5461653331294656
+  },
+  {
+    "standard": "HBM4",
+    "mode": "hand",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r4",
+    "simulation_seconds": 0.4673791197128594,
+    "process_seconds": 0.5214407630264759
+  },
+  {
+    "standard": "HBM4",
+    "mode": "forward",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r4",
+    "simulation_seconds": 0.4258919055573642,
+    "process_seconds": 0.47988401306793094
+  },
+  {
+    "standard": "HBM4",
+    "mode": "dominance",
+    "traffic": "mixed",
+    "q": 32,
+    "tag": "r4",
+    "simulation_seconds": 0.45248197484761477,
+    "process_seconds": 0.5068261460401118
+  },
+  {
+    "standard": "HBM4",
+    "mode": "baseline",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 0.6765328380279243,
+    "process_seconds": 0.7308173766359687
+  },
+  {
+    "standard": "HBM4",
+    "mode": "hand",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 0.6185319698415697,
+    "process_seconds": 0.6726080290973186
+  },
+  {
+    "standard": "HBM4",
+    "mode": "forward",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 0.5563881960697472,
+    "process_seconds": 0.6108979508280754
+  },
+  {
+    "standard": "HBM4",
+    "mode": "dominance",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 0.5932090822607279,
+    "process_seconds": 0.6474410928785801
+  },
+  {
+    "standard": "HBM4",
+    "mode": "combined",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r0",
+    "simulation_seconds": 0.5378147540614009,
+    "process_seconds": 0.5922698038630188
+  },
+  {
+    "standard": "HBM4",
+    "mode": "hand",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 0.6160410456359386,
+    "process_seconds": 0.6705293762497604
+  },
+  {
+    "standard": "HBM4",
+    "mode": "forward",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 0.5573953627608716,
+    "process_seconds": 0.6116532771848142
+  },
+  {
+    "standard": "HBM4",
+    "mode": "dominance",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 0.5948855266906321,
+    "process_seconds": 0.6490594581700861
+  },
+  {
+    "standard": "HBM4",
+    "mode": "combined",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 0.533514263574034,
+    "process_seconds": 0.5876035708934069
+  },
+  {
+    "standard": "HBM4",
+    "mode": "baseline",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r1",
+    "simulation_seconds": 0.6766314953565598,
+    "process_seconds": 0.7309937616810203
+  },
+  {
+    "standard": "HBM4",
+    "mode": "forward",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 0.5536881689913571,
+    "process_seconds": 0.6080628512427211
+  },
+  {
+    "standard": "HBM4",
+    "mode": "dominance",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 0.5929350350052118,
+    "process_seconds": 0.6471880371682346
+  },
+  {
+    "standard": "HBM4",
+    "mode": "combined",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 0.5372134898789227,
+    "process_seconds": 0.591769996099174
+  },
+  {
+    "standard": "HBM4",
+    "mode": "baseline",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 0.6779460213147104,
+    "process_seconds": 0.7322004800662398
+  },
+  {
+    "standard": "HBM4",
+    "mode": "hand",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r2",
+    "simulation_seconds": 0.6159450151026249,
+    "process_seconds": 0.6702674408443272
+  },
+  {
+    "standard": "HBM4",
+    "mode": "dominance",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 0.5932576740160584,
+    "process_seconds": 0.647775812074542
+  },
+  {
+    "standard": "HBM4",
+    "mode": "combined",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 0.53702771384269,
+    "process_seconds": 0.5909981410950422
+  },
+  {
+    "standard": "HBM4",
+    "mode": "baseline",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 0.6766466139815748,
+    "process_seconds": 0.7311914572492242
+  },
+  {
+    "standard": "HBM4",
+    "mode": "hand",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 0.6175113320350647,
+    "process_seconds": 0.6721215983852744
+  },
+  {
+    "standard": "HBM4",
+    "mode": "forward",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r3",
+    "simulation_seconds": 0.5567102432250977,
+    "process_seconds": 0.610805950127542
+  },
+  {
+    "standard": "HBM4",
+    "mode": "combined",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 0.5355199407786131,
+    "process_seconds": 0.5897925919853151
+  },
+  {
+    "standard": "HBM4",
+    "mode": "baseline",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 0.6745922500267625,
+    "process_seconds": 0.7289912360720336
+  },
+  {
+    "standard": "HBM4",
+    "mode": "hand",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 0.616651798132807,
+    "process_seconds": 0.6709719840437174
+  },
+  {
+    "standard": "HBM4",
+    "mode": "forward",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 0.5540984403342009,
+    "process_seconds": 0.6084448657929897
+  },
+  {
+    "standard": "HBM4",
+    "mode": "dominance",
+    "traffic": "h264",
+    "q": 128,
+    "tag": "r4",
+    "simulation_seconds": 0.5946953520178795,
+    "process_seconds": 0.648909651208669
+  }
+]
