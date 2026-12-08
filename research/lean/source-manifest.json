@@ -1,0 +1,14 @@
+{
+  "parent": "e3b7ee5cf2576e630be4d0b1e3f2185aff9de3b6",
+  "sha256": {
+    "src/ramulator/controller/scheduler/impl/frfcfs_rowhit.cpp": "058ec8f1b048f7a686e1903768de4f7264af6c26f0d4b3b99ed26cdee6d654a7",
+    "src/ramulator/dram/node.cpp": "8ada07329597cc118038969dbc0ae34fa2f2820d04c10b333b48834879ce4c42",
+    "src/ramulator/dram/device.cpp": "a39142d56118b772ff698bbb30cf7463493e1ca5b41011d31012e2f10e1c5909",
+    "src/ramulator/controller/controller_base.cpp": "8a8984e1731e80e84d631a6de70a4ff3ec99877566b14827ca651ca5d4bc8dca",
+    "src/ramulator/controller/impl/generic_ddr_controller.cpp": "03fffb90d986d2d5032f22fe05c39aa52175d45770c00f2d5357b4c11cb00b5a",
+    "src/ramulator/controller/impl/hbm34_controller.cpp": "94b34ab60681afff5115fca422b198a6463f4a63c910f3fa08b9f8c2b8c0a213",
+    "src/ramulator/python/bindings.cpp": "917a8d5baf64cc2c68436e91a51708c688944fe9434967c508311af8e12c1ec6",
+    "baseline:src/ramulator/controller/scheduler/impl/frfcfs.cpp": "d822738aa625c45e6026b44401e185637352e710b0d54dbdf575f98a2541959d"
+  },
+  "translation": "manual abstraction, no automated correspondence proof"
+}

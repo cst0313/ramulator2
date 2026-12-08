@@ -1,0 +1,29 @@
+Rules.lean:99:28: error: failed to synthesize
+  Decidable (checked (fun n => Except.ok (false, n + 1)) 0 winner later ≠ Except.ok (winner, 0))
+
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Rules.lean:103:28: error: failed to synthesize
+  Decidable (checked (fun x => Except.error "observed exception") 0 winner later ≠ Except.ok (winner, 0))
+
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Rules.lean:131:23: error: unexpected token 'prefix'; expected '_' or identifier
+Rules.lean:131:29: error: unexpected identifier; expected ':'
+Rules.lean:132:12: error: unexpected token '&&'; expected ':'
+Rules.lean:132:32: error: unexpected token '&&'; expected ':'
+Rules.lean:132:53: error: unexpected token '&&'; expected ':'
+Rules.lean:133:14: error: unexpected token '<;>'; expected ':'
+'Ramulator.ready_dominates' depends on axioms: [propext]
+'Ramulator.stable_tie' depends on axioms: [propext]
+'Ramulator.representative_dominates' depends on axioms: [propext]
+'Ramulator.step_eq' depends on axioms: [propext]
+'Ramulator.scan_eq' depends on axioms: [propext]
+'Ramulator.eligible_scan_eq' depends on axioms: [propext]
+'Ramulator.omit_if_effect_free' depends on axioms: [propext]
+'Ramulator.counter_effect_breaks_omission' depends on axioms: [sorryAx]
+'Ramulator.exception_breaks_omission' depends on axioms: [sorryAx]
+'Ramulator.swapped_tie_changes_winner' does not depend on any axioms
+'Ramulator.unequal_readiness_breaks_representative' does not depend on any axioms
+'Ramulator.lookup_forwarding' does not depend on any axioms
+'Ramulator.old_state_is_not_live_state' does not depend on any axioms
+'Ramulator.max_deadline' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rules.lean:151:14: error: unknown constant 'Ramulator.shared_prefix'

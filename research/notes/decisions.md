@@ -12,7 +12,7 @@ experiments; the newest Arm result has its own raw files and notes.
 | R2 automatic policy factoring | Manual invocation-local regions have scoped gains; stock-compiler clone/visibility route is parked without an actual safe transformation. |
 | LPDDR5 generated region | Prior dense/H264 native gains were scoped; small-queue ambiguity/regression remains. Not evidence for DDR5/HBM Arm. |
 | R8 ordered rebuild-and-sort | Earlier cost gate failed; do not repeat tuning without a new mechanism. |
-| R8 streaming dominance + lookup forwarding | Retained RowHit lead. DDR4 Arm validation passed; cross-standard Arm timing pending. |
+| R8 streaming dominance + lookup forwarding | Retained RowHit lead. DDR4 Arm validation passed. Correction on 8 December: job6661 DDR5/HBM3/HBM4 Arm results are now verified; see pgx-standards-result.md. This supersedes the preparation-only status. |
 | FRFCFS standalone streaming replacement | Failed the dense comparison against retained R1+direct; retain that stronger comparator rather than claiming a universal winner. |
 | Comparator derivation | Shared value guard can be derived from source tails, but effects/binding changes defeat automatic deletion. Production effect certificate remains absent. |
 | R3 sibling exclusion / R4 guarded blocks | Parked, without a new applicable fan-out or full-block certificate. |
