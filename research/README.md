@@ -1,5 +1,11 @@
 # Exact acceleration research for Ramulator
 
+The [semester report draft](semester/article.md) brings the simulation
+walkthrough, paired Arm results, compiler refusal, and new effect-slicing
+boundary into one record. See the [claim-to-evidence table](semester/claims.md),
+[poster outline](semester/poster.md), and [Zurich-time run log](semester/run.tsv).
+The notes below preserve the original preparation and portability checkpoints.
+
 This branch preserves the current experimental source and evidence for Jeffrey
 Chang's semester project. It starts from upstream-compatible baseline
 `c6c7a5de0cef35935d6fad7369e6271406798865`; it does not replace the repository's
