@@ -5,7 +5,7 @@ import copy
 import hashlib
 import json
 import math
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 import re
 import statistics as st
 import zipfile
@@ -64,7 +64,7 @@ def main():
             if n.startswith('harness/'):
                 harness_hashes[n] = hashlib.sha256(read(n)).hexdigest()
                 if args.source_root:
-                    p = args.source_root / 'research/experiments/pgx_standards' / Path(n).name
+                    p = args.source_root / 'research/experiments/pgx_standards' / PurePosixPath(n).name
                     assert p.read_bytes() == read(n), ('harness differs', n)
         expected_sem = [(s,t,q,'semantic',m) for s in STANDARDS for t,q in CASES for m in MODES+['audit']]
         expected_timed = [(s,t,q,f'r{r}',MODES[(r+i)%5]) for s in STANDARDS for t,q in CASES for r in range(5) for i in range(5)]
@@ -83,12 +83,12 @@ def main():
             assert data['seconds'] == record['simulation_seconds']
             assert math.isfinite(record['process_seconds']) and record['process_seconds'] > data['seconds'] > 0
             cmd = command['args']; ce = command['env']
-            assert cmd[3] == s and Path(cmd[4]).name == t+'.trace' and cmd[5] == str(q)
-            assert Path(cmd[6]).name == stem+'.json' and cmd[7] == str(int(tag=='semantic'))
+            assert cmd[3] == s and PurePosixPath(cmd[4]).name == t+'.trace' and cmd[5] == str(q)
+            assert PurePosixPath(cmd[6]).name == stem+'.json' and cmd[7] == str(int(tag=='semantic'))
             assert ce['RAMULATOR_R1_DRAIN'] == '1' and ce['OMP_NUM_THREADS'] == '1'
             assert ('RAMULATOR_REGION' in ce) == (m != 'baseline')
             assert ('RAMULATOR_R1_CALLBACK' in ce) == (tag == 'semantic')
-            expected_lib = str(Path(cmd[2]) if m=='baseline' else Path(cmd[6]).parent.parent/s/m)
+            expected_lib = str(PurePosixPath(cmd[2]) if m=='baseline' else PurePosixPath(cmd[6]).parent.parent/s/m)
             assert ce['LD_LIBRARY_PATH'].split(':')[0] == expected_lib
             mapped = {line.split()[-1] for line in read(p+'.maps').decode().splitlines() if 'libramulator.so' in line}
             assert mapped == {expected_lib+'/libramulator.so'}

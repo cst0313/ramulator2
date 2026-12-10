@@ -4,20 +4,27 @@ Semester report draft · 9 December 2026 · Source checkpoint `dcfee51`
 
 ## Abstract
 
-Can a cycle-accurate DRAM simulator do less work when its queues stay busy,
-while preserving command times, request completions and the existing extension
-lifecycle? We trace a request through Ramulator and compare three ways to
-reduce repeated evaluation inside a scheduling invocation. The existing
-guarded RowHit combination speeds up dense whole-process runs by 1.215–1.304×
-against the original scheduler across DDR5, HBM3 and HBM4 in one native Arm
-allocation. Against the faster single shortcut in each round, it improves by
-1.038–1.074×. We also derive a boundary for automatic effect-preserving
-slicing. When an ordered readiness result is dead, an earlier pure test can
-still decide whether a later effect occurs. Only an established pure,
-terminating suffix can be removed under the modeled contract. No such
-separation was certified at the public query in the inspected build. The next research
-question is whether an explicit, reusable effect boundary preserves existing
-extensions and exposes enough work to matter in native runs.
+A request can spend many cycles waiting in Ramulator's queue. In each scan,
+the simulator works out what command the request needs next and whether that
+command can issue. Some of those answers cannot change which request wins.
+For example, a later arrival cannot beat an already ready, earlier arrival.
+The host can sometimes skip a query while simulating the same command order.
+
+On six dense DDR5, HBM3 and HBM4 cases, the existing combined scheduler used
+about **18–23% less whole-process time** than the original scheduler and
+**4–7% less** than the faster single shortcut in each round. The five paired
+rounds per case came from one Arm allocation.
+
+We also studied what happens when the timing query has effects of its own.
+Even an unused answer can decide whether a later step logs an event or throws.
+In our ordered model, the worst case requires keeping every independent check
+through the last possible effect. The inspected C++ build still lacks the
+binding and live-tree guarantees needed to apply this result transparently.
+The next experiment tests whether an explicit interface can preserve those
+effects and remove a real traversal.
+
+[Portrait explainer](figures/semester-poster.pdf) ·
+[Explore the paired runs in Plotly](figures/poster-pairs.html)
 
 ## Questions and contributions
 
@@ -64,18 +71,19 @@ Job 6660 uses DDR4 RowHit and provides 100 samples. Job 6661 uses DDR5
 `DDR5_16Gb_x8/DDR5_4800B` with GenericDDR, plus HBM3
 `HBM3_16Gb_8hi/HBM3_6400Mbps` and HBM4 `HBM4_32Gb_8Hi/HBM4_8000Mbps`
 with HBM34. The latter retains separate row/column slots, edges and pairing
-filters. The workload set is read q128, mixed q512, mixed q32 and an H264 q128
-memory-trace prefix. Each is 32,768 accesses with saturation-style retries.
+filters. The workloads are read-only traffic at queue depth 128, mixed traffic
+at depths 512 and 32, and an H264 memory-trace prefix at depth 128. Each contains
+32,768 accesses. Requests are retried when the queue is full.
 The Job 6661 setup uses one controller, Open row policy, AllBank refresh,
 RoBaRaCoCh, equal frontend/memory clock ratios and full callback drain.
 The H264 prefix omits CPU instruction gaps and does not establish application IPC.
 
 Five arms compare the original scan, the guarded hand region, forwarding,
 dominance and the combination. Each Job 6661 case has five cyclically ordered
-rounds with each arm in each position once. The paired block is the case and
-round on the same allocation. The reported ratio is the median of same-round
-ratios. The faster-single comparison uses the minimum of forwarding and
-dominance in each round, including a retained DDR5 forwarding outlier.
+rounds with each arm in each position once. Compare two arms only within the
+same case and round. The reported speedup is the median of the five paired
+ratios. The faster-single comparison uses whichever of forwarding and dominance
+finished first in that round. One DDR5 forwarding outlier remains in the raw data.
 The predeclared dense gate requires all five rounds to improve and median
 speedup above 1.03× against original and faster single. It does not apply to
 the q32 or H264 checks.
@@ -190,13 +198,14 @@ versions in [requirements](requirements.txt):
 python -m pip install -r research/semester/requirements.txt
 python research/semester/check_effect_slice.py research/semester/effect-slice-evidence.json
 python research/semester/plot_results.py research/semester/figures
-python research/semester/make_poster.py research/semester/figures/semester-poster.pdf
+python research/semester/make_poster.py research/semester/figures/semester-poster.pdf --interactive research/semester/figures/poster-pairs.html
+python research/semester/verify_evidence.py
 python research/results/pgx-6660/recompute.py
 ```
 
 The plots regenerate from the committed raw samples and check against the
-archived paired ratios. The Plotly HTML loads its rendering library from the
-Plotly CDN. For the original configurations and isolated Slurm setup, see
+archived paired ratios. The interactive files load Plotly from its CDN.
+For the original configurations and isolated Slurm setup, see
 the [Job 6660 launcher](../experiments/pgx_portability/README.md) and
 [Job 6661 launcher and gate](../experiments/pgx_standards/README.txt).
 The Job 6661 report records the archive SHA256 and full reanalysis command.
@@ -214,5 +223,5 @@ event observations, tests with extensions outside the initial workload,
 a stronger host/build comparison, and a closer comparison of implementation
 coverage with conventional compiler slicing. These remain open research goals.
 
-[Claim-to-evidence table](claims.md) · [Portrait poster PDF](figures/semester-poster.pdf) · [Poster outline](poster.md) ·
+[Claim-to-evidence table](claims.md) · [Verification record](verification.md) · [Portrait poster PDF](figures/semester-poster.pdf) · [Poster guide](poster.md) ·
 [Draft supervisor update](supervisor-update.md)

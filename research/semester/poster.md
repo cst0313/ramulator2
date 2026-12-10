@@ -1,19 +1,21 @@
-# Poster outline
+# When can Ramulator skip a DRAM timing check?
 
-[Print-ready portrait PDF, 24 × 36 inches](figures/semester-poster.pdf)
+[Portrait PDF, 24 × 36 inches](figures/semester-poster.pdf) ·
+[Interactive Plotly chart](figures/poster-pairs.html) · [Full article](article.md)
 
-**Working title**
+Start with one waiting read that needs three commands. Then compare two
+requests to show why the later one cannot win, regardless of whether it is
+ready. The central chart shows how much whole-process time the combined
+scheduler saved. The final example shows how deleting a check can change
+whether a later step logs an event.
 
-Exact acceleration inside busy DRAM scheduling cycles
+The PDF and Plotly chart use the same Job 6661 records. Each dot is one
+paired comparison. Each line shows the observed minimum and maximum, with
+a separate mark for the median. Open the HTML locally to see both runtimes
+and the selected comparator for any round.
 
-| Panel | Content | Visual |
-| --- | --- | --- |
-| Question | Busy ticks still execute controller and extension logic. Where can exact work disappear inside a decision? | [Request lifecycle and plugin observations](architecture.md) |
-| Mechanism | Keep the existing policy. Share bank lookup work and use the ready incumbent to avoid dominated timing reads under scoped conditions. | [Scheduling decision](architecture.md#scheduling-decision) with the changed checks marked |
-| Native evidence | Show dense DDR5/HBM3/HBM4 pairs and the advantage over the faster individual shortcut. Label five paired rounds and one Arm allocation. | [Paired process runtimes](figures/paired-process.pdf), [ablations](figures/simulation-ablations.pdf) |
-| Negative result | A false readiness gate can mask a later effect. Moving the last observable gate reduces or eliminates the removable suffix. | Two-child examples from the [model witnesses](effect-slice-evidence.json) |
-| Next test | Compare one explicit effect boundary with the existing path under independent, result-dependent, throwing and opaque behavior. Timing follows the semantic gate. | [Hypothesis and stop conditions](effect-slice-result.md#next-discriminating-experiment) |
-
-Use a short footer for source commit, the claim table, reproducibility commands
-and the limits of callback digests and single-allocation inference. The effect
-slice is an abstract result with a negative production applicability decision.
+The presentation follows the worked example in [Pekhimenko's ASPLOS 2015 poster](https://users.ece.cmu.edu/~omutlu/pub/toggle-aware-data-compression_src-asplos15-poster.pdf)
+and the progression from mechanism to measured results in
+[Zhang et al.'s ISCA 2019 poster](https://ppl.stanford.edu/papers/isca19_poster.pdf).
+See the [claim table](claims.md) and [verification record](verification.md)
+for what the experiment and model support.

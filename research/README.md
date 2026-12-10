@@ -3,7 +3,8 @@
 The [semester report draft](semester/article.md) brings the simulation
 walkthrough, paired Arm results, compiler refusal, and new effect-slicing
 boundary into one record. See the [claim-to-evidence table](semester/claims.md),
-[poster outline](semester/poster.md), and [Zurich-time run log](semester/run.tsv).
+[portrait explainer](semester/poster.md), [verification record](semester/verification.md),
+and [Zurich-time run log](semester/run.tsv).
 The notes below preserve the original preparation and portability checkpoints.
 
 This branch preserves the current experimental source and evidence for Jeffrey
